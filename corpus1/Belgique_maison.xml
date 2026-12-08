@@ -1,0 +1,572 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Belgique">
+    <stimulus name="maison">
+      <reaction type="singleword" frequency="57" head_word="toit">
+        <text>toit</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="37" head_word="foyer">
+        <text>foyer</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="20" head_word="famille">
+        <text>famille</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="19" head_word="appartement">
+        <text>appartement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="19" head_word="cocon">
+        <text>cocon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="17" head_word="habitat">
+        <text>habitat</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="13" head_word="abri">
+        <text>abri</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="13" head_word="habitation">
+        <text>habitation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="jardin">
+        <text>jardin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="11" head_word="soi" deprel_group="nmod">
+        <text>chez_soi</text>
+        <pos_sequence>ADP PRON</pos_sequence>
+        <explanation>Головное слово: soi (PRON), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="nid">
+        <text>nid</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="refuge">
+        <text>refuge</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="sécurité">
+        <text>sécurité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="chaleur">
+        <text>chaleur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="porte">
+        <text>porte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="château">
+        <text>château</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="confort">
+        <text>confort</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="home">
+        <text>home</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="repos">
+        <text>repos</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="bien-être">
+        <text>bien-être</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="bonheur">
+        <text>bonheur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="close">
+        <text>close</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="demeure">
+        <text>demeure</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="habiter">
+        <text>habiter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="home" deprel_group="flat:foreign">
+        <text>home_sweet_home</text>
+        <pos_sequence>X X X</pos_sequence>
+        <explanation>Головное слово: home (X), deprel: flat:foreign, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="E.T.">
+        <text>E.T.</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="chambre">
+        <text>chambre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="chaud">
+        <text>chaud</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="domicile">
+        <text>domicile</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="hutte">
+        <text>hutte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="protection">
+        <text>protection</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="villa">
+        <text>villa</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="bateau">
+        <text>bateau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="bicoque">
+        <text>bicoque</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="briques">
+        <text>briques</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="cabane">
+        <text>cabane</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="cheminée">
+        <text>cheminée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="moi" deprel_group="nmod">
+        <text>chez_moi</text>
+        <pos_sequence>ADP PRON</pos_sequence>
+        <explanation>Головное слово: moi (PRON), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fenêtre">
+        <text>fenêtre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="garage">
+        <text>garage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="havre">
+        <text>havre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="logement">
+        <text>logement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="logis">
+        <text>logis</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mère">
+        <text>mère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="paix">
+        <text>paix</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="parents">
+        <text>parents</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="soi">
+        <text>soi</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="tanière">
+        <text>tanière</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="vivre">
+        <text>vivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="voiture">
+        <text>voiture</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="E.T." deprel_group="nmod">
+        <text>E.T._téléphone_maison</text>
+        <pos_sequence>PROPN NOUN NOUN</pos_sequence>
+        <explanation>Головное слово: E.T. (PROPN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="Esneux">
+        <text>Esneux</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="accueillante">
+        <text>accueillante</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="antre">
+        <text>antre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="arbre">
+        <text>arbre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="auto">
+        <text>auto</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="avoir">
+        <text>avoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="belle">
+        <text>belle</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bercail">
+        <text>bercail</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="familial" deprel_group="amod">
+        <text>bien_familial</text>
+        <pos_sequence>ADV ADJ</pos_sequence>
+        <explanation>Головное слово: familial (ADJ), deprel: amod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="blanche">
+        <text>blanche</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bleue">
+        <text>bleue</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="boite" deprel_group="nmod">
+        <text>boite_aux_lettres</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: boite (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="brique">
+        <text>brique</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bulle">
+        <text>bulle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bâtiment">
+        <text>bâtiment</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="calme">
+        <text>calme</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="casa">
+        <text>casa</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="caverne">
+        <text>caverne</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chalet">
+        <text>chalet</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chaleureuse">
+        <text>chaleureuse</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chien">
+        <text>chien</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cocon" deprel_group="nmod">
+        <text>cocon_familial</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: cocon (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="commune">
+        <text>commune</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="construire">
+        <text>construire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="convivialité">
+        <text>convivialité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cosy">
+        <text>cosy</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="couleur">
+        <text>couleur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="briques" deprel_group="nmod">
+        <text>de_briques</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: briques (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="retraite" deprel_group="nmod">
+        <text>de_retraite</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: retraite (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="dessin" deprel_group="nmod">
+        <text>dessin_de_maison_d'enfant</text>
+        <pos_sequence>NOUN ADP NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: dessin (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="douillette">
+        <text>douillette</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bois" deprel_group="nmod">
+        <text>en_bois</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: bois (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="brique" deprel_group="nmod">
+        <text>en_brique</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: brique (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="enfance">
+        <text>enfance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="essentielle">
+        <text>essentielle</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="familiale">
+        <text>familiale</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="garnir" deprel_group="acl">
+        <text>garnir_sa_maison</text>
+        <pos_sequence>VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: garnir (VERB), deprel: acl, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="grotte" deprel_group="nmod">
+        <text>grotte_améliorée</text>
+        <pos_sequence>NOUN VERB</pos_sequence>
+        <explanation>Головное слово: grotte (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ici">
+        <text>ici</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="immeuble">
+        <text>immeuble</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="indépendance">
+        <text>indépendance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="kot">
+        <text>kot</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="lieu">
+        <text>lieu</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="loyer">
+        <text>loyer</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maisonnette">
+        <text>maisonnette</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maman">
+        <text>maman</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="manoir">
+        <text>manoir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mobile">
+        <text>mobile</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cocon" deprel_group="nmod">
+        <text>mon_cocon</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: cocon (NOUN), deprel: nmod, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ménage">
+        <text>ménage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nature">
+        <text>nature</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="neuve">
+        <text>neuve</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="niche">
+        <text>niche</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nostalgie">
+        <text>nostalgie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nous">
+        <text>nous</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partir">
+        <text>partir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="passive">
+        <text>passive</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pavillon">
+        <text>pavillon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="payée">
+        <text>payée</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="petite">
+        <text>petite</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plan">
+        <text>plan</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poisson">
+        <text>poisson</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poupée">
+        <text>poupée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="prison">
+        <text>prison</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="propriétaire">
+        <text>propriétaire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="propriété">
+        <text>propriété</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rare">
+        <text>rare</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="restriction">
+        <text>restriction</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="retour">
+        <text>retour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rideau">
+        <text>rideau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="résidence">
+        <text>résidence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rêve">
+        <text>rêve</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soleil">
+        <text>soleil</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soupir">
+        <text>soupir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="stabilité">
+        <text>stabilité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="structure">
+        <text>structure</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="sweet" deprel_group="dep">
+        <text>sweet_home</text>
+        <pos_sequence>X X</pos_sequence>
+        <explanation>Головное слово: sweet (X), deprel: dep, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tranquillité">
+        <text>tranquillité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="travail">
+        <text>travail</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vacances">
+        <text>vacances</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ville">
+        <text>ville</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="vendre" deprel_group="acl">
+        <text>à_vendre</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: vendre (VERB), deprel: acl, head-текст: maison</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="âme">
+        <text>âme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="âtre">
+        <text>âtre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

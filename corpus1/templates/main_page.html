@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог стимулов</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: #faf3f3;
+            margin: 0;
+            padding: 2.5rem 1.5rem;
+            color: #3d2b2b;
+        }
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.6rem;
+        }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            position: relative;
+            background: #f5dede;
+            border-radius: 22px;
+            padding: 3rem 3rem;
+            min-height: 300px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .hero-text { max-width: 520px; z-index: 2; }
+        .hero-text h1 {
+            font-size: 2.6rem;
+            line-height: 1.1;
+            margin: 0 0 1rem;
+            color: #3d2b2b;
+            font-weight: 800;
+            letter-spacing: -.01em;
+        }
+        .hero-text p {
+            font-size: 1.05rem;
+            color: #8a7373;
+            margin: 0 0 1.8rem;
+        }
+        .btn-dark {
+            display: inline-block;
+            background: #3d2b2b;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: .95rem;
+            padding: .85rem 1.6rem;
+            border-radius: 999px;
+            border: none;
+            cursor: pointer;
+            transition: background .15s ease, transform .15s ease;
+        }
+        .btn-dark:hover { background: #543b3b; transform: translateY(-1px); }
+
+        /* Декоративный граф справа в hero */
+        .hero-graph {
+            position: relative;
+            width: 340px;
+            height: 260px;
+            flex-shrink: 0;
+        }
+        .hero-graph svg { width: 100%; height: 100%; display: block; }
+        .hero-graph .center-label {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 22px;
+            font-style: italic;
+            font-weight: 600;
+            fill: #ffffff;
+        }
+        .hero-graph .leaf-label {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            font-size: 13px;
+            fill: #3d2b2b;
+        }
+
+        /* ---------- Нижняя часть ---------- */
+        .bottom {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.6rem;
+        }
+        @media (max-width: 800px) {
+            .bottom { grid-template-columns: 1fr; }
+            .hero { flex-direction: column; align-items: flex-start; padding: 2rem 1.6rem; }
+            .hero-graph { display: none; }
+            .hero-text h1 { font-size: 2rem; }
+        }
+
+        /* Карточка стимула */
+        .stim-card {
+            background: #fff;
+            border: 1px solid #e8c5c5;
+            border-radius: 18px;
+            padding: 1.8rem 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 220px;
+        }
+        .badge {
+            display: inline-block;
+            background: #f5dede;
+            color: #3d2b2b;
+            font-size: .7rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            padding: .35rem .7rem;
+            border-radius: 999px;
+            align-self: flex-start;
+        }
+        .stim-card h2 {
+            font-size: 2.2rem;
+            margin: 1rem 0 .4rem;
+            font-weight: 800;
+            color: #3d2b2b;
+        }
+        .stim-meta {
+            font-size: .85rem;
+            color: #8a7373;
+        }
+        .stim-footer {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+        .stim-footer .btn-dark { padding: .7rem 1.3rem; font-size: .88rem; }
+
+        /* Тёмная карточка */
+        .info-card {
+            background: #3d2b2b;
+            color: #fff;
+            border-radius: 18px;
+            padding: 1.8rem 2rem;
+            min-height: 220px;
+        }
+        .info-card h3 {
+            font-size: 1.25rem;
+            margin: 0 0 1.3rem;
+            font-weight: 700;
+        }
+        .info-card ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: .9rem;
+        }
+        .info-card li {
+            display: flex;
+            align-items: center;
+            gap: .75rem;
+            font-size: .95rem;
+            color: #f5dede;
+        }
+        .info-card li::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #f5dede;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Каталог стимулов</h1>
+            <p>Выберите слово, чтобы перейти к его реакциям.</p>
+            <a href="catalog" class="btn-dark">Открыть каталог &rarr;</a>
+        </div>
+
+        <div class="hero-graph" aria-hidden="true">
+            <svg viewBox="0 0 340 260">
+                <!-- Ребра -->
+                <g stroke="#3d2b2b" stroke-width="1.5" opacity="0.7">
+                    <line x1="170" y1="130" x2="170" y2="50"/>
+                    <line x1="170" y1="130" x2="255" y2="90"/>
+                    <line x1="170" y1="130" x2="255" y2="175"/>
+                    <line x1="170" y1="130" x2="170" y2="215"/>
+                    <line x1="170" y1="130" x2="85" y2="175"/>
+                    <line x1="170" y1="130" x2="85" y2="90"/>
+                </g>
+                <!-- Листья -->
+                <g>
+                    <circle cx="170" cy="50"  r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                    <circle cx="255" cy="90"  r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                    <circle cx="255" cy="175" r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                    <circle cx="170" cy="215" r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                    <circle cx="85"  cy="175" r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                    <circle cx="85"  cy="90"  r="24" fill="#ffffff" stroke="#c9a9a9" stroke-width="1.5"/>
+                </g>
+                <!-- Центр -->
+                <circle cx="170" cy="130" r="48" fill="#3d2b2b"/>
+                <text x="170" y="136" text-anchor="middle" class="center-label">aimer</text>
+
+                <!-- Подписи листьев -->
+                <text x="170" y="55"  text-anchor="middle" class="leaf-label">plaire</text>
+                <text x="255" y="95"  text-anchor="middle" class="leaf-label">adorer</text>
+                <text x="255" y="180" text-anchor="middle" class="leaf-label">passion</text>
+                <text x="170" y="220" text-anchor="middle" class="leaf-label">bonheur</text>
+                <text x="85"  y="180" text-anchor="middle" class="leaf-label">cœur</text>
+                <text x="85"  y="95"  text-anchor="middle" class="leaf-label">amour</text>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ================= НИЖНЯЯ ЧАСТЬ ================= -->
+    <section class="bottom" id="catalog">
+
+        <!-- Карточка стимула (шаблон — цикл вставите сами) -->
+        <article class="stim-card">
+            <span class="badge">Стимул 01</span>
+            <div>
+                <h2>aimer</h2>
+            </div>
+            <div class="stim-footer">
+                <div class="stim-meta">
+                    <!-- Здесь будет список стран: Франция · Бельгия · Швейцария · Канада -->
+                    Франция · Бельгия · Швейцария · Канада
+                </div>
+                <a href="aimer/France" class="btn-dark">Изучить стимул &rarr;</a>
+            </div>
+        </article>
+
+        <!-- Тёмная карточка -->
+        <aside class="info-card">
+            <h3>Что можно исследовать?</h3>
+            <ul>
+                <li>Графы ассоциативных связей</li>
+                <li>Статистика и частотность реакций</li>
+                <li>Сравнение четырёх стран</li>
+                <li>Морфология и синтаксис</li>
+            </ul>
+        </aside>
+    </section>
+
+</div>
+</body>
+</html>

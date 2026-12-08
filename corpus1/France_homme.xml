@@ -1,0 +1,627 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="France">
+    <stimulus name="homme">
+      <reaction type="singleword" frequency="362" head_word="femelle">
+        <text>femelle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="16" head_word="humain">
+        <text>humain</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="fort">
+        <text>fort</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="grand">
+        <text>grand</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="mâle">
+        <text>mâle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="sexe">
+        <text>sexe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="masculin">
+        <text>masculin</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="beau">
+        <text>beau</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="viril">
+        <text>viril</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="virilité">
+        <text>virilité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="barbe">
+        <text>barbe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="force">
+        <text>force</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="humanité">
+        <text>humanité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="mari">
+        <text>mari</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="humain" deprel_group="amod">
+        <text>être_humain</text>
+        <pos_sequence>AUX ADJ</pos_sequence>
+        <explanation>Головное слово: humain (ADJ), deprel: amod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="bien" deprel_group="nmod">
+        <text>de_bien</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: bien (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="jeune">
+        <text>jeune</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="lui">
+        <text>lui</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="mec">
+        <text>mec</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="monsieur">
+        <text>monsieur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="sexe" deprel_group="nmod">
+        <text>sexe_masculin</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: sexe (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="époux">
+        <text>époux</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="Adam">
+        <text>Adam</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="Neandertal">
+        <text>Neandertal</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="animal">
+        <text>animal</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="d'affaire">
+        <text>d'affaire</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="Neandertal" deprel_group="nmod">
+        <text>de_Neandertal</text>
+        <pos_sequence>ADP PROPN</pos_sequence>
+        <explanation>Головное слово: Neandertal (PROPN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="main" deprel_group="nmod">
+        <text>de_main</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: main (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="debout">
+        <text>debout</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="cavernes" deprel_group="nmod">
+        <text>des_cavernes</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: cavernes (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="enfant">
+        <text>enfant</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="frère">
+        <text>frère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="gars">
+        <text>gars</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="homme">
+        <text>homme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="intelligence">
+        <text>intelligence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="moi">
+        <text>moi</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mystère">
+        <text>mystère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="personne">
+        <text>personne</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="pouvoir">
+        <text>pouvoir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="singe">
+        <text>singe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="sport">
+        <text>sport</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="faire" deprel_group="acl">
+        <text>à_tout_faire</text>
+        <pos_sequence>ADP PRON VERB</pos_sequence>
+        <explanation>Головное слово: faire (VERB), deprel: acl, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="-lige">
+        <text>-lige</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="Isha">
+        <text>Isha</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ado">
+        <text>ado</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="amour">
+        <text>amour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aventurier">
+        <text>aventurier</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="basket">
+        <text>basket</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bel">
+        <text>bel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bon">
+        <text>bon</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bonhomme">
+        <text>bonhomme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="caractère">
+        <text>caractère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chiant">
+        <text>chiant</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="citoyen">
+        <text>citoyen</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="complexe">
+        <text>complexe</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="compliqué">
+        <text>compliqué</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="compétition">
+        <text>compétition</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="costard">
+        <text>costard</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="costume">
+        <text>costume</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="courageux">
+        <text>courageux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="courtois">
+        <text>courtois</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="curieuse">
+        <text>curieuse</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="câlin">
+        <text>câlin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="d'état">
+        <text>d'état</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="confiance" deprel_group="nmod">
+        <text>de_confiance</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: confiance (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="foi" deprel_group="nmod">
+        <text>de_foi</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: foi (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="peine" deprel_group="nmod">
+        <text>de_peine</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: peine (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="talent" deprel_group="nmod">
+        <text>de_talent</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: talent (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="destructeur">
+        <text>destructeur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="diriger">
+        <text>diriger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="discrimination">
+        <text>discrimination</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="droits" deprel_group="nmod">
+        <text>droits_de_l'homme</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: droits (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="drôle" deprel_group="amod">
+        <text>drôle_de_race</text>
+        <pos_sequence>ADJ ADP NOUN</pos_sequence>
+        <explanation>Головное слово: drôle (ADJ), deprel: amod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="envie">
+        <text>envie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="existentielle">
+        <text>existentielle</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fardeau">
+        <text>fardeau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="femme">
+        <text>femme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="femmes">
+        <text>femmes</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="genre">
+        <text>genre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="guerre">
+        <text>guerre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="homme" deprel_group="nmod">
+        <text>homme_de_peine</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="homme" deprel_group="nmod">
+        <text>homme_libre,_toujours_tu_chériras_la_mer</text>
+        <pos_sequence>NOUN ADJ PUNCT ADV PRON VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="honneur">
+        <text>honneur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="hormone">
+        <text>hormone</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ignorant">
+        <text>ignorant</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="imparfait">
+        <text>imparfait</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="imprévisible">
+        <text>imprévisible</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="inconscience">
+        <text>inconscience</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="individu" deprel_group="amod">
+        <text>individu_sexe_masculin</text>
+        <pos_sequence>ADJ NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: individu (ADJ), deprel: amod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="intègre">
+        <text>intègre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="joie">
+        <text>joie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="l'autre">
+        <text>l'autre</text>
+        <pos_sequence>DET</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="planète" deprel_group="nmod">
+        <text>l'autre_planète/</text>
+        <pos_sequence>DET ADJ NOUN SYM</pos_sequence>
+        <explanation>Головное слово: planète (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="gent" deprel_group="nmod">
+        <text>la_gent_masculine</text>
+        <pos_sequence>DET NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: gent (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="mien" deprel_group="nmod">
+        <text>le_mien</text>
+        <pos_sequence>DET ADJ</pos_sequence>
+        <explanation>Головное слово: mien (ADJ), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="hommes" deprel_group="nmod">
+        <text>les_hommes</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: hommes (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="hommes" deprel_group="nmod">
+        <text>les_hommes_tous_les_mêmes</text>
+        <pos_sequence>DET NOUN ADJ DET ADJ</pos_sequence>
+        <explanation>Головное слово: hommes (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="libre">
+        <text>libre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="loup">
+        <text>loup</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="macho">
+        <text>macho</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="masculinité">
+        <text>masculinité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maturité">
+        <text>maturité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="menteur">
+        <text>menteur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="moderne">
+        <text>moderne</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="humanité" deprel_group="nmod">
+        <text>moitié_humanité</text>
+        <pos_sequence>NOUN NOUN</pos_sequence>
+        <explanation>Головное слово: humanité (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="motivation">
+        <text>motivation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="moustache">
+        <text>moustache</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="muscle">
+        <text>muscle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="musclé">
+        <text>musclé</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="mâle" deprel_group="amod">
+        <text>mâle_de_la_femme</text>
+        <pos_sequence>ADJ ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: mâle (ADJ), deprel: amod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="méchant">
+        <text>méchant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="normal">
+        <text>normal</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nu">
+        <text>nu</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="objet">
+        <text>objet</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="opposé" deprel_group="amod">
+        <text>opposé_de_femme</text>
+        <pos_sequence>ADJ ADP NOUN</pos_sequence>
+        <explanation>Головное слово: opposé (ADJ), deprel: amod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="oui">
+        <text>oui</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ovni">
+        <text>ovni</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pantalon">
+        <text>pantalon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pareil">
+        <text>pareil</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partenaire">
+        <text>partenaire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="patate">
+        <text>patate</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="phallocrate">
+        <text>phallocrate</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="physique">
+        <text>physique</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poil">
+        <text>poil</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poils">
+        <text>poils</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="politique">
+        <text>politique</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="problème">
+        <text>problème</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="problèmes">
+        <text>problèmes</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="protecteur">
+        <text>protecteur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="présence">
+        <text>présence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="puissant">
+        <text>puissant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="riche">
+        <text>riche</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="roux">
+        <text>roux</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="moitié" deprel_group="nmod">
+        <text>sa_moitié</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: moitié (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sage">
+        <text>sage</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sensualité">
+        <text>sensualité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="homme" deprel_group="vocative">
+        <text>un_homme_averti_en_vaut_deux</text>
+        <pos_sequence>NOUN DET NOUN ADJ PRON NUM</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: vocative, head-текст: vaut</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="homme" deprel_group="nmod">
+        <text>un_homme_un_vrai</text>
+        <pos_sequence>DET NOUN DET NOUN</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="universel">
+        <text>universel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="violence">
+        <text>violence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="voiture">
+        <text>voiture</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="vie" deprel_group="nmod">
+        <text>à_vie</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: vie (NOUN), deprel: nmod, head-текст: homme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="épaules">
+        <text>épaules</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="érotisé">
+        <text>érotisé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="état">
+        <text>état</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="évolution">
+        <text>évolution</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

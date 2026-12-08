@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог стимулов</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: #faf3f3;
+            margin: 0;
+            padding: 2.5rem 1.5rem;
+            color: #3d2b2b;
+        }
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1.6rem;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .header h1 {
+            font-size: 2rem;
+            margin: 0;
+            font-weight: 800;
+        }
+        .back-link {
+            font-size: .9rem;
+            color: #8a7373;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover { color: #3d2b2b; }
+
+        .subtitle {
+            font-size: 1rem;
+            color: #8a7373;
+            margin: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.6rem;
+        }
+
+        .stim-card {
+            background: #fff;
+            border: 1px solid #e8c5c5;
+            border-radius: 18px;
+            padding: 1.6rem 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 200px;
+            transition: box-shadow .15s ease, transform .15s ease;
+        }
+        .stim-card:hover {
+            box-shadow: 0 8px 24px rgba(61,43,43,.10);
+            transform: translateY(-2px);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #f5dede;
+            color: #3d2b2b;
+            font-size: .7rem;
+            font-weight: 700;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            padding: .35rem .7rem;
+            border-radius: 999px;
+            align-self: flex-start;
+        }
+
+        .stim-card h2 {
+            font-size: 2rem;
+            margin: 1rem 0 .4rem;
+            font-weight: 800;
+            color: #3d2b3b;
+        }
+
+        .stim-footer {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-top: 1.2rem;
+        }
+        .stim-meta {
+            font-size: .82rem;
+            color: #8a7373;
+            line-height: 1.4;
+        }
+
+        .btn-dark {
+            display: inline-block;
+            background: #3d2b2b;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: .85rem;
+            padding: .65rem 1.2rem;
+            border-radius: 999px;
+            border: none;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background .15s ease;
+        }
+        .btn-dark:hover { background: #543b3b; }
+
+        .empty {
+            text-align: center;
+            color: #8a7373;
+            padding: 3rem 1rem;
+            background: #fff;
+            border: 1px dashed #e8c5c5;
+            border-radius: 18px;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <header class="header">
+        <h1>Каталог стимулов</h1>
+        <a href="{{ url_for('main_page') }}" class="back-link">&larr; На главную</a>
+    </header>
+    <p class="subtitle">Выберите слово, чтобы перейти к его реакциям.</p>
+
+    {% if stimuli %}
+    <div class="grid">
+        {% for s in stimuli %}
+        <article class="stim-card">
+            <span class="badge">Стимул {{ '%02d'|format(loop.index) }}</span>
+            <h2>{{ s.name }}</h2>
+            <div class="stim-footer">
+                <div class="stim-meta">
+                    {% if s.countries %}{{ s.countries|join(' · ') }}{% else %}Нет данных{% endif %}
+                </div>
+                {% if s.countries %}
+                <a href="{{ url_for('stimulus_page', stimulus=s.name, country=s.countries[0]) }}" class="btn-dark">Изучить стимул &rarr;</a>
+                {% endif %}
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty">Пока нет ни одного стимула. Добавьте XML-файлы вида <code>страна_стимул.xml</code>.</div>
+    {% endif %}
+
+</div>
+</body>
+</html>

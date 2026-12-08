@@ -1,0 +1,60 @@
+Source	GraphColl collocates
+Headless	false
+Corpus	France_aimer.txt
+Subcorpus	whole corpus
+Subcorpus grammar tokens	1232
+Subcorpus texts	1
+Unit	word (lowercase)
+Collocation window	L1-R1
+Query	aimer
+Expanded query	aimer
+Frequency	621
+Relative frequency (per 1M)	504058.44155844155
+Range	1
+Collocates	193
+Filter	"Freq. (collocation)"=numberRange(5.0, Infinity) & "Log Dice"=numberRange(6.0, Infinity, NaN)
+Filtered collocates	38
+Table rows	38
+Sorting	Log Dice (descending)
+Decimal separator	,
+Grouping separator	 
+--------------------------------------------------
+No.	Collocate	Distribution	Freq. (collocation)	Freq. (subcorpus)	Log Dice	MI	Delta P1	Delta P2
+1	amour	0	154	77	12,8	2,0	0,4	1,6
+2	adorer	0	106	53	12,3	2,0	0,3	1,6
+3	détester	0	86	43	12,1	2,0	0,2	1,6
+4	haïr	0	52	26	11,4	2,0	0,1	1,5
+5	cœur	0	52	26	11,4	2,0	0,1	1,5
+6	vivre	0	38	19	10,9	2,0	0,09	1,5
+7	donner	0	36	18	10,9	2,0	0,09	1,5
+8	bonheur	0	28	14	10,5	2,0	0,07	1,5
+9	chérir	0	28	14	10,5	2,0	0,07	1,5
+10	toujours	0	24	12	10,3	2,0	0,06	1,5
+11	apprécier	0	22	11	10,2	2,0	0,05	1,5
+12	partager	0	20	10	10,0	2,0	0,05	1,5
+13	vie	0	18	9	9,9	2,0	0,04	1,5
+14	la_vie	0	16	8	9,7	2,0	0,04	1,5
+15	passion	0	14	7	9,5	2,0	0,03	1,5
+16	à_la_folie	0	14	7	9,5	2,0	0,03	1,5
+17	sentiment	0	14	7	9,5	2,0	0,03	1,5
+18	désirer	0	12	6	9,3	2,0	0,03	1,5
+19	aimer	0	20	621	9,0	-4,0	-1,0	-1,0
+20	passionnément	0	10	5	9,0	2,0	0,02	1,5
+21	embrasser	0	10	5	9,0	2,0	0,02	1,5
+22	à_perdre_la_raison	0	10	5	9,0	2,0	0,02	1,5
+23	femme	0	8	4	8,7	2,0	0,02	1,5
+24	couple	0	8	4	8,7	2,0	0,02	1,5
+25	folie	0	8	4	8,7	2,0	0,02	1,5
+26	son_prochain	0	8	4	8,7	2,0	0,02	1,5
+27	mourir	0	8	4	8,7	2,0	0,02	1,5
+28	tendresse	0	8	4	8,7	2,0	0,02	1,5
+29	amoureux	0	6	3	8,3	2,0	0,01	1,5
+30	famille	0	6	3	8,3	2,0	0,01	1,5
+31	fort	0	6	3	8,3	2,0	0,01	1,5
+32	souffrir	0	6	3	8,3	2,0	0,01	1,5
+33	beaucoup	0	6	3	8,3	2,0	0,01	1,5
+34	love	0	6	3	8,3	2,0	0,01	1,5
+35	enfant	0	6	3	8,3	2,0	0,01	1,5
+36	enfants	0	6	3	8,3	2,0	0,01	1,5
+37	amant	0	6	3	8,3	2,0	0,01	1,5
+38	plaisir	0	6	3	8,3	2,0	0,01	1,5

@@ -1,0 +1,382 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Belgique">
+    <stimulus name="avoir">
+      <reaction type="singleword" frequency="157" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="105" head_word="posséder">
+        <text>posséder</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="15" head_word="argent">
+        <text>argent</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="donner">
+        <text>donner</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="pouvoir">
+        <text>pouvoir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="biens">
+        <text>biens</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="faim">
+        <text>faim</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="possession">
+        <text>possession</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="été">
+        <text>été</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="besoin">
+        <text>besoin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="argent" deprel_group="obj">
+        <text>de_l'argent</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: argent (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="obtenir">
+        <text>obtenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="temps">
+        <text>temps</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="auxiliaire">
+        <text>auxiliaire</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="prendre">
+        <text>prendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="temps" deprel_group="obl:arg">
+        <text>du_temps</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: temps (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="détenir">
+        <text>détenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="être" deprel_group="conj">
+        <text>et_être</text>
+        <pos_sequence>CCONJ AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: conj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="eu">
+        <text>eu</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="l'air">
+        <text>l'air</text>
+        <pos_sequence>DET</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mal">
+        <text>mal</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="objet">
+        <text>objet</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="perdre">
+        <text>perdre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="peur">
+        <text>peur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="chose" deprel_group="obj">
+        <text>quelque_chose</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: chose (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="recevoir">
+        <text>recevoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="savoir">
+        <text>savoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="vouloir">
+        <text>vouloir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="accumuler">
+        <text>accumuler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="acquis">
+        <text>acquis</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="appartenir">
+        <text>appartenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="avare">
+        <text>avare</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="aux:tense">
+        <text>avoir_les_dents_longues</text>
+        <pos_sequence>AUX DET NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: avoir (AUX), deprel: aux:tense, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="aux:tense">
+        <text>avoir_peur</text>
+        <pos_sequence>AUX NOUN</pos_sequence>
+        <explanation>Головное слово: avoir (AUX), deprel: aux:tense, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bien" deprel_group="advmod">
+        <text>bien_(les_biens_matériels)</text>
+        <pos_sequence>ADV PUNCT DET NOUN ADJ PUNCT</pos_sequence>
+        <explanation>Головное слово: bien (ADV), deprel: advmod, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bonbons">
+        <text>bonbons</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="capital">
+        <text>capital</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chaud">
+        <text>chaud</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="choses">
+        <text>choses</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chèque">
+        <text>chèque</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="consommation">
+        <text>consommation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="espoir" deprel_group="obl:arg">
+        <text>de_l'espoir</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: espoir (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="chance" deprel_group="obj">
+        <text>de_la_chance</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: chance (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="biens" deprel_group="obj">
+        <text>des_biens</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: biens (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="histoires" deprel_group="obj">
+        <text>des_histoires</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: histoires (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="sous" deprel_group="obj">
+        <text>des_sous</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: sous (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="valeurs" deprel_group="obj">
+        <text>des_valeurs</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: valeurs (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="devoir">
+        <text>devoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dire">
+        <text>dire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bol" deprel_group="obl:arg">
+        <text>du_bol</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: bol (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="sens" deprel_group="obl:arg">
+        <text>du_bon_sens</text>
+        <pos_sequence>ADP DET ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: sens (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="obl:arg">
+        <text>du_cœur</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pain" deprel_group="obj">
+        <text>du_pain_sur_la_planche</text>
+        <pos_sequence>ADP DET NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: pain (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="talent" deprel_group="obl:arg">
+        <text>du_talent</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: talent (NOUN), deprel: obl:arg, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="désirer">
+        <text>désirer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="xcomp">
+        <text>en_avoir_ou_pas</text>
+        <pos_sequence>PRON VERB CCONJ ADV</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: xcomp, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fortune">
+        <text>fortune</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="froid">
+        <text>froid</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="garder">
+        <text>garder</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="homme">
+        <text>homme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="je">
+        <text>je</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="job">
+        <text>job</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="jouer">
+        <text>jouer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="paix" deprel_group="obj">
+        <text>la_paix</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: paix (NOUN), deprel: obj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="manger">
+        <text>manger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mangé">
+        <text>mangé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="matérialisme">
+        <text>matérialisme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="matériel">
+        <text>matériel</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mien">
+        <text>mien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="reparandum">
+        <text>mieux_vaut_un_que_deux_tu_l'auras</text>
+        <pos_sequence>VERB ADV DET SCONJ NUM PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: reparandum, head-текст: vaut</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="conj">
+        <text>ou_pas</text>
+        <pos_sequence>CCONJ ADV</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="conj">
+        <text>ou_être</text>
+        <pos_sequence>CCONJ AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: conj, head-текст: avoir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partager">
+        <text>partager</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="patrimoine">
+        <text>patrimoine</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="peu">
+        <text>peu</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pognon">
+        <text>pognon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="propriété">
+        <text>propriété</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rendre">
+        <text>rendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="riche">
+        <text>riche</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="richesse">
+        <text>richesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rien">
+        <text>rien</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sous">
+        <text>sous</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tant">
+        <text>tant</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tenir">
+        <text>tenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="trop">
+        <text>trop</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vendre">
+        <text>vendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vécu">
+        <text>vécu</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

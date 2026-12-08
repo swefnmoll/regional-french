@@ -1,0 +1,562 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Canada">
+    <stimulus name="aimer">
+      <reaction type="singleword" frequency="45" head_word="amour">
+        <text>amour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="41" head_word="adorer">
+        <text>adorer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="21" head_word="haïr">
+        <text>haïr</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="20" head_word="cœur">
+        <text>cœur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="17" head_word="détester">
+        <text>détester</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="donner">
+        <text>donner</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="bonheur">
+        <text>bonheur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="10" head_word="prochain" deprel_group="obj">
+        <text>son_prochain</text>
+        <pos_sequence>DET ADJ</pos_sequence>
+        <explanation>Головное слово: prochain (ADJ), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="famille">
+        <text>famille</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="apprécier">
+        <text>apprécier</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="partager">
+        <text>partager</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="beaucoup">
+        <text>beaucoup</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="chérir">
+        <text>chérir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="enfants">
+        <text>enfants</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="5" head_word="vie" deprel_group="obj">
+        <text>la_vie</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: vie (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="toujours">
+        <text>toujours</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="vivre">
+        <text>vivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="amoureux">
+        <text>amoureux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="d'amour">
+        <text>d'amour</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="joie">
+        <text>joie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="tendresse">
+        <text>tendresse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="folie" deprel_group="obl:arg">
+        <text>à_la_folie</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: folie (NOUN), deprel: obl:arg, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="amitié">
+        <text>amitié</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="femme">
+        <text>femme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="l'autre">
+        <text>l'autre</text>
+        <pos_sequence>DET</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="sentiment">
+        <text>sentiment</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="affection">
+        <text>affection</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="agréable">
+        <text>agréable</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="amant">
+        <text>amant</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="embrasser">
+        <text>embrasser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="homme">
+        <text>homme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="inconditionnellement">
+        <text>inconditionnellement</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="jouir">
+        <text>jouir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="love">
+        <text>love</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="parler">
+        <text>parler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="passion">
+        <text>passion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="plaisir">
+        <text>plaisir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="quelqu'un">
+        <text>quelqu'un</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="monde" deprel_group="obj">
+        <text>tout_le_monde</text>
+        <pos_sequence>ADJ DET NOUN</pos_sequence>
+        <explanation>Головное слово: monde (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="perdre" deprel_group="xcomp">
+        <text>à_perdre_la_raison</text>
+        <pos_sequence>ADP VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: perdre (VERB), deprel: xcomp, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="14" deprel_group="obl:mod">
+        <text>14_février</text>
+        <pos_sequence>NUM NOUN</pos_sequence>
+        <explanation>Головное слово: 14 (NUM), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="Frederick">
+        <text>Frederick</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="aimer" deprel_group="xcomp">
+        <text>aimer_son_prochain</text>
+        <pos_sequence>VERB DET ADJ</pos_sequence>
+        <explanation>Головное слово: aimer (VERB), deprel: xcomp, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="altruisme">
+        <text>altruisme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ami">
+        <text>ami</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="amour" deprel_group="obj">
+        <text>amour__toujours</text>
+        <pos_sequence>NOUN ADV</pos_sequence>
+        <explanation>Головное слово: amour (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="amoureuse">
+        <text>amoureuse</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="animaux">
+        <text>animaux</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="appréciation">
+        <text>appréciation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="beau">
+        <text>beau</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bien-être">
+        <text>bien-être</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="aimer" deprel_group="discourse">
+        <text>c'est_ce_qu'il_y_a_de_plus_beau</text>
+        <pos_sequence>VERB PRON AUX PRON PRON PRON VERB ADP ADV ADJ</pos_sequence>
+        <explanation>Головное слово: aimer (VERB), deprel: discourse, head-текст: ce</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cadeau">
+        <text>cadeau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chaleur">
+        <text>chaleur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chaud">
+        <text>chaud</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="contrainte">
+        <text>contrainte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="couple">
+        <text>couple</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="câlin">
+        <text>câlin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="d'avantage">
+        <text>d'avantage</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="danger">
+        <text>danger</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="difficile">
+        <text>difficile</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dormir">
+        <text>dormir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="désir">
+        <text>désir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="désirer">
+        <text>désirer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="amour" deprel_group="obl:mod">
+        <text>en_amour</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: amour (NOUN), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="essentiel">
+        <text>essentiel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="faire">
+        <text>faire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="xcomp">
+        <text>faire_l'amour</text>
+        <pos_sequence>VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: faire (VERB), deprel: xcomp, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fils">
+        <text>fils</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="flou">
+        <text>flou</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="follement">
+        <text>follement</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="frères">
+        <text>frères</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="grâce">
+        <text>grâce</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="généreux">
+        <text>généreux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="haine">
+        <text>haine</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="important">
+        <text>important</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="inconditionnel">
+        <text>inconditionnel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="intensité">
+        <text>intensité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="l'amour">
+        <text>l'amour</text>
+        <pos_sequence>DET</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="autres" deprel_group="obj">
+        <text>les_autres</text>
+        <pos_sequence>DET PRON</pos_sequence>
+        <explanation>Головное слово: autres (PRON), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="lire">
+        <text>lire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maman">
+        <text>maman</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="manger">
+        <text>manger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mari">
+        <text>mari</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="compagnon" deprel_group="obj">
+        <text>mon_compagnon</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: compagnon (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="homme" deprel_group="obj">
+        <text>mon_homme</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="monde">
+        <text>monde</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mourir">
+        <text>mourir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mère">
+        <text>mère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nature">
+        <text>nature</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="oser">
+        <text>oser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="papillon" deprel_group="obj">
+        <text>papillon_dans_le_ventre</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: papillon (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partage">
+        <text>partage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="participer">
+        <text>participer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="passionnément">
+        <text>passionnément</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="toujours" deprel_group="advmod">
+        <text>pour_toujours</text>
+        <pos_sequence>ADP ADV</pos_sequence>
+        <explanation>Головное слово: toujours (ADV), deprel: advmod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="prochain">
+        <text>prochain</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="respecter">
+        <text>respecter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ressentir">
+        <text>ressentir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rester">
+        <text>rester</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rire">
+        <text>rire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rêve">
+        <text>rêve</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'aimer">
+        <text>s'aimer</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="aimer" deprel_group="xcomp">
+        <text>s'aimer_les_uns_les_autres</text>
+        <pos_sequence>PRON VERB DET PRON DET PRON</pos_sequence>
+        <explanation>Головное слово: aimer (VERB), deprel: xcomp, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="famille" deprel_group="obj">
+        <text>sa_famille</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: famille (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="mère" deprel_group="obj">
+        <text>sa_mère</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: mère (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="attente" deprel_group="obl:mod">
+        <text>sans_attente</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: attente (NOUN), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="compter" deprel_group="advcl">
+        <text>sans_compter</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: compter (VERB), deprel: advcl, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="discrimination" deprel_group="obl:mod">
+        <text>sans_discrimination</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: discrimination (NOUN), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="limite" deprel_group="obl:mod">
+        <text>sans_limite</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: limite (NOUN), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="raison" deprel_group="obl:mod">
+        <text>sans_raison</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: raison (NOUN), deprel: obl:mod, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sauver">
+        <text>sauver</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="savoir">
+        <text>savoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="savourer">
+        <text>savourer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="donner" deprel_group="xcomp">
+        <text>se_donner</text>
+        <pos_sequence>PRON VERB</pos_sequence>
+        <explanation>Головное слово: donner (VERB), deprel: xcomp, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sensation">
+        <text>sensation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sentiments">
+        <text>sentiments</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="enfants" deprel_group="obj">
+        <text>ses_enfants</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: enfants (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soi-meme">
+        <text>soi-meme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="frère" deprel_group="obj">
+        <text>son_frère</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: frère (NOUN), deprel: obj, head-текст: aimer</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="souffrir">
+        <text>souffrir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="toi">
+        <text>toi</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="toucher">
+        <text>toucher</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tout">
+        <text>tout</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vouloir">
+        <text>vouloir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="youpi">
+        <text>youpi</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="échec">
+        <text>échec</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="écrire">
+        <text>écrire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="éperdument">
+        <text>éperdument</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

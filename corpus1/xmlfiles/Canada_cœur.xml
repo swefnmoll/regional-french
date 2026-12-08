@@ -1,0 +1,587 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Canada">
+    <stimulus name="cœur">
+      <reaction type="singleword" frequency="66" head_word="amour">
+        <text>amour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="23" head_word="organe">
+        <text>organe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="17" head_word="tendre">
+        <text>tendre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="13" head_word="aimer">
+        <text>aimer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="13" head_word="rouge">
+        <text>rouge</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="13" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="ouvert">
+        <text>ouvert</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="battre">
+        <text>battre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="sang">
+        <text>sang</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="brisé">
+        <text>brisé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="sensible">
+        <text>sensible</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="foie">
+        <text>foie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="pompe">
+        <text>pompe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="poumon">
+        <text>poumon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="raison">
+        <text>raison</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="5" head_word="cœur" deprel_group="nmod">
+        <text>à_cœur</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="âme">
+        <text>âme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="pierre" deprel_group="nmod">
+        <text>de_pierre</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: pierre (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="main">
+        <text>main</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="maladie">
+        <text>maladie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="pur">
+        <text>pur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="sentiment">
+        <text>sentiment</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="tête">
+        <text>tête</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="centre">
+        <text>centre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="lion" deprel_group="nmod">
+        <text>de_lion</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: lion (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="main" deprel_group="nmod">
+        <text>sur_la_main</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: main (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="tendresse">
+        <text>tendresse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="vital">
+        <text>vital</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="artère">
+        <text>artère</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="atout">
+        <text>atout</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="battements">
+        <text>battements</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="briser">
+        <text>briser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="chaleur">
+        <text>chaleur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="corps">
+        <text>corps</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="courage">
+        <text>courage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="pirate" deprel_group="nmod">
+        <text>de_pirate</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: pirate (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="dur">
+        <text>dur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fleur">
+        <text>fleur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="flèche">
+        <text>flèche</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fragile">
+        <text>fragile</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="grand">
+        <text>grand</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="généreux">
+        <text>généreux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="infarctus">
+        <text>infarctus</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="muscle">
+        <text>muscle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="or">
+        <text>or</text>
+        <pos_sequence>CCONJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="par">
+        <text>par</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="passion">
+        <text>passion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="rose">
+        <text>rose</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="santé">
+        <text>santé</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="prendre" deprel_group="acl">
+        <text>à_prendre</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: prendre (VERB), deprel: acl, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nsubj">
+        <text>a_ses_raisons</text>
+        <pos_sequence>NOUN DET NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nsubj, head-текст: a</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aimant">
+        <text>aimant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aime">
+        <text>aime</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="amitié">
+        <text>amitié</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="anatomie">
+        <text>anatomie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ange">
+        <text>ange</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aorte">
+        <text>aorte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="heures" deprel_group="nmod">
+        <text>après_9_heures</text>
+        <pos_sequence>ADP NUM NOUN</pos_sequence>
+        <explanation>Головное слово: heures (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ardeur">
+        <text>ardeur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="artichaut">
+        <text>artichaut</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="artères">
+        <text>artères</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attaque">
+        <text>attaque</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attendrissant">
+        <text>attendrissant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="acl">
+        <text>avoir_du</text>
+        <pos_sequence>VERB ADP DET</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: acl, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="acl">
+        <text>avoir_une_bonne_aura</text>
+        <pos_sequence>VERB DET ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: acl, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bat">
+        <text>bat</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="battement">
+        <text>battement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="beauté">
+        <text>beauté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="blessé">
+        <text>blessé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bon">
+        <text>bon</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bonheur">
+        <text>bonheur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bonté">
+        <text>bonté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cardiaque">
+        <text>cardiaque</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="central">
+        <text>central</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="centre" deprel_group="nmod">
+        <text>centre_d'intérêt</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: centre (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chaud">
+        <text>chaud</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="circulation" deprel_group="nmod">
+        <text>circulation_sanguine</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: circulation (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="coup" deprel_group="nmod">
+        <text>coup_de_cœur</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: coup (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="coups">
+        <text>coups</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cran">
+        <text>cran</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="croisé">
+        <text>croisé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nmod">
+        <text>cœur_artificiel</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nmod">
+        <text>cœur_de_rocker</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nmod">
+        <text>cœur_ouvert</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nmod">
+        <text>cœur_sur_la_main</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bon" deprel_group="nmod">
+        <text>de_bon</text>
+        <pos_sequence>ADP INTJ</pos_sequence>
+        <explanation>Головное слово: bon (INTJ), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bœuf" deprel_group="nmod">
+        <text>de_bœuf</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: bœuf (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cèleri" deprel_group="nmod">
+        <text>de_cèleri</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: cèleri (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="loup" deprel_group="nmod">
+        <text>de_loup</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: loup (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="raison" deprel_group="nmod">
+        <text>de_raison</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: raison (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="rocker" deprel_group="nmod">
+        <text>de_rocker</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: rocker (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dessin">
+        <text>dessin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="or" deprel_group="nmod">
+        <text>en_or</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: or (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="esprit">
+        <text>esprit</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="estomac">
+        <text>estomac</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fatigué">
+        <text>fatigué</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fibrillation">
+        <text>fibrillation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="gauche">
+        <text>gauche</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="gros">
+        <text>gros</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="générosité">
+        <text>générosité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="haut">
+        <text>haut</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="dislocated:subj">
+        <text>il_bat</text>
+        <pos_sequence>NOUN PRON</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: dislocated:subj, head-текст: bat</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="joyeux">
+        <text>joyeux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="libre">
+        <text>libre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mal">
+        <text>mal</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="malade">
+        <text>malade</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="amour" deprel_group="nmod">
+        <text>mon_amour</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: amour (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="moteur">
+        <text>moteur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="organe" deprel_group="nmod">
+        <text>organe_faisant_circuler_le_sang</text>
+        <pos_sequence>NOUN AUX VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: organe (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="organe" deprel_group="nmod">
+        <text>organe_malade</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: organe (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="palpitation">
+        <text>palpitation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partage">
+        <text>partage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="partie" deprel_group="nmod">
+        <text>partie_du_corps</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: partie (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="perdu">
+        <text>perdu</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plein">
+        <text>plein</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plonger">
+        <text>plonger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pomme">
+        <text>pomme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poumons">
+        <text>poumons</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="précieux">
+        <text>précieux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="nsubj">
+        <text>qui_soupire_n'a_pas_ce_qu'il_désire</text>
+        <pos_sequence>NOUN PRON VERB ADV ADV PRON PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: nsubj, head-текст: a</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="racine">
+        <text>racine</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="raisons">
+        <text>raisons</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sacré">
+        <text>sacré</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="sang" deprel_group="nmod">
+        <text>sang_de_la_vie</text>
+        <pos_sequence>NOUN ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: sang (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sauf">
+        <text>sauf</text>
+        <pos_sequence>CCONJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="science">
+        <text>science</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sœur">
+        <text>sœur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tempête">
+        <text>tempête</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tendon">
+        <text>tendon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tristesse">
+        <text>tristesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="un">
+        <text>un</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vaillant">
+        <text>vaillant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ventre">
+        <text>ventre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vivant">
+        <text>vivant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="émotion">
+        <text>émotion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="état" deprel_group="nmod">
+        <text>état_d'âme</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: état (NOUN), deprel: nmod, head-текст: cœur</explanation>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

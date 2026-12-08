@@ -1,0 +1,486 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Suisse">
+    <stimulus name="faire">
+      <reaction type="singleword" frequency="36" head_word="défaire">
+        <text>défaire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="22" head_word="agir">
+        <text>agir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="action">
+        <text>action</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="11" head_word="devoir">
+        <text>devoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="11" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="10" head_word="exécuter">
+        <text>exécuter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="accomplir">
+        <text>accomplir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="réaliser">
+        <text>réaliser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="fabriquer">
+        <text>fabriquer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="créer">
+        <text>créer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="dire">
+        <text>dire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="travail">
+        <text>travail</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="construire">
+        <text>construire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="5" head_word="chose" deprel_group="obj">
+        <text>quelque_chose</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: chose (NOUN), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="savoir">
+        <text>savoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="actif">
+        <text>actif</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="taire">
+        <text>taire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="travailler">
+        <text>travailler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="dur">
+        <text>dur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="essayer">
+        <text>essayer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="faire">
+        <text>faire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="faire" deprel_group="aux:caus">
+        <text>faire_faire</text>
+        <pos_sequence>AUX AUX</pos_sequence>
+        <explanation>Головное слово: faire (AUX), deprel: aux:caus, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="liste">
+        <text>liste</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="semblant">
+        <text>semblant</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="valoir">
+        <text>valoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="amour">
+        <text>amour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="avancer">
+        <text>avancer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="avoir">
+        <text>avoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="mieux" deprel_group="obl:arg">
+        <text>de_son_mieux</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: mieux (NOUN), deprel: obl:arg, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="donner">
+        <text>donner</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="entreprendre">
+        <text>entreprendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fatigue">
+        <text>fatigue</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fer">
+        <text>fer</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="l'amour">
+        <text>l'amour</text>
+        <pos_sequence>DET</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="laisser">
+        <text>laisser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="bien" deprel_group="obj">
+        <text>le_bien</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: bien (NOUN), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="manger">
+        <text>manger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="ménage">
+        <text>ménage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="plaisir">
+        <text>plaisir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="produire">
+        <text>produire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="rien">
+        <text>rien</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="tout">
+        <text>tout</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="achever">
+        <text>achever</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="activer">
+        <text>activer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="activité">
+        <text>activité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="affaire">
+        <text>affaire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aller">
+        <text>aller</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="artisan">
+        <text>artisan</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="autrement">
+        <text>autrement</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="avec">
+        <text>avec</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bagages">
+        <text>bagages</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bouger">
+        <text>bouger</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bricoler">
+        <text>bricoler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="ce" deprel_group="obj">
+        <text>ce_qui_plaît</text>
+        <pos_sequence>PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: ce (PRON), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="choses">
+        <text>choses</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="confectionner">
+        <text>confectionner</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="connaitre">
+        <text>connaitre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="crêpes">
+        <text>crêpes</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cuire">
+        <text>cuire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cuisine">
+        <text>cuisine</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="devoirs">
+        <text>devoirs</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="do" deprel_group="obj">
+        <text>do_it!</text>
+        <pos_sequence>X X PUNCT</pos_sequence>
+        <explanation>Головное слово: do (X), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dodo">
+        <text>dodo</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dormir">
+        <text>dormir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bien" deprel_group="obl:arg">
+        <text>du_bien</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: bien (NOUN), deprel: obl:arg, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="mal" deprel_group="obl:arg">
+        <text>du_mal</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: mal (NOUN), deprel: obl:arg, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="vélo" deprel_group="obl:arg">
+        <text>du_vélo</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: vélo (NOUN), deprel: obl:arg, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="effectuer">
+        <text>effectuer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="encore!">
+        <text>encore!</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="aux:caus">
+        <text>faire_faire_mais_ne_pas_laisser_faire</text>
+        <pos_sequence>AUX AUX CCONJ ADV ADV VERB VERB</pos_sequence>
+        <explanation>Головное слово: faire (AUX), deprel: aux:caus, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="aux:caus">
+        <text>faire_la_vaisselle</text>
+        <pos_sequence>AUX DET NOUN</pos_sequence>
+        <explanation>Головное слово: faire (AUX), deprel: aux:caus, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="aux:caus">
+        <text>faire_semblant</text>
+        <pos_sequence>AUX VERB</pos_sequence>
+        <explanation>Головное слово: faire (AUX), deprel: aux:caus, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="finir">
+        <text>finir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="foire">
+        <text>foire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="gâteau">
+        <text>gâteau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="jouer">
+        <text>jouer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="fête" deprel_group="obj">
+        <text>la_fête</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: fête (NOUN), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="guerre" deprel_group="obj">
+        <text>la_guerre</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: guerre (NOUN), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="vaisselle" deprel_group="obj">
+        <text>la_vaisselle</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: vaisselle (NOUN), deprel: obj, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="liberté">
+        <text>liberté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="main">
+        <text>main</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="manipuler">
+        <text>manipuler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="marcher">
+        <text>marcher</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mieux">
+        <text>mieux</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="advmod">
+        <text>ne_pas_faire</text>
+        <pos_sequence>ADV ADV VERB</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="advcl">
+        <text>on_peut_rester_sans_rien_faire</text>
+        <pos_sequence>VERB PRON VERB ADP PRON VERB</pos_sequence>
+        <explanation>Головное слово: faire (VERB), deprel: advcl, head-текст: peut</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="opérer">
+        <text>opérer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="organiser">
+        <text>organiser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="parfaire">
+        <text>parfaire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="part">
+        <text>part</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="advmod">
+        <text>pas_faire</text>
+        <pos_sequence>ADV VERB</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="penser">
+        <text>penser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="peur">
+        <text>peur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pipi">
+        <text>pipi</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pire" deprel_group="advmod">
+        <text>pire_que_bien</text>
+        <pos_sequence>ADV SCONJ ADV</pos_sequence>
+        <explanation>Головное слово: pire (ADV), deprel: advmod, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="préparer">
+        <text>préparer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pâte">
+        <text>pâte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="que">
+        <text>que</text>
+        <pos_sequence>SCONJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="refaire">
+        <text>refaire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="repasser">
+        <text>repasser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="repos">
+        <text>repos</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="xcomp">
+        <text>rien_faire</text>
+        <pos_sequence>PRON VERB</pos_sequence>
+        <explanation>Головное слово: faire (VERB), deprel: xcomp, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'occuper">
+        <text>s'occuper</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="savoir-faire">
+        <text>savoir-faire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soi-même">
+        <text>soi-même</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="aux:caus">
+        <text>toujours_faire...</text>
+        <pos_sequence>AUX ADV PUNCT</pos_sequence>
+        <explanation>Головное слово: faire (AUX), deprel: aux:caus, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="utile">
+        <text>utile</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vaisselle">
+        <text>vaisselle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="faire" deprel_group="xcomp">
+        <text>vaut_mieux_que_braire</text>
+        <pos_sequence>VERB ADV SCONJ ADJ</pos_sequence>
+        <explanation>Головное слово: faire (VERB), deprel: xcomp, head-текст: vaut</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="verbe">
+        <text>verbe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="volonté">
+        <text>volonté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="manger" deprel_group="xcomp">
+        <text>à_manger</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: manger (VERB), deprel: xcomp, head-текст: faire</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="éphémère">
+        <text>éphémère</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

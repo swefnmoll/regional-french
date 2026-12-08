@@ -1,0 +1,44 @@
+Source	GraphColl collocates
+Headless	false
+Corpus	Suisse_aimer.txt
+Subcorpus	whole corpus
+Subcorpus grammar tokens	632
+Subcorpus texts	1
+Unit	word (lowercase)
+Collocation window	L1-R1
+Query	aimer
+Expanded query	aimer
+Frequency	318
+Relative frequency (per 1M)	503164.5569620253
+Range	1
+Collocates	119
+Filter	"Freq. (collocation)"=numberRange(5.0, Infinity) & "Log Dice"=numberRange(6.0, Infinity, NaN)
+Filtered collocates	22
+Table rows	22
+Sorting	Log Dice (descending)
+Decimal separator	,
+Grouping separator	 
+--------------------------------------------------
+No.	Collocate	Distribution	Freq. (collocation)	Freq. (subcorpus)	Log Dice	MI	Delta P1	Delta P2
+1	amour	0	94	47	13,0	2,0	0,4	1,6
+2	adorer	0	68	34	12,6	2,0	0,3	1,6
+3	haïr	0	42	21	12,0	2,0	0,2	1,5
+4	détester	0	32	16	11,6	2,0	0,2	1,5
+5	cœur	0	24	12	11,2	2,0	0,1	1,5
+6	vivre	0	18	9	10,8	2,0	0,09	1,5
+7	la_vie	0	16	8	10,7	2,0	0,08	1,5
+8	son_prochain	0	12	6	10,2	2,0	0,06	1,5
+9	bonheur	0	12	6	10,2	2,0	0,06	1,5
+10	apprécier	0	12	6	10,2	2,0	0,06	1,5
+11	femme	0	10	5	10,0	2,0	0,05	1,5
+12	autre	0	10	5	10,0	2,0	0,05	1,5
+13	vie	0	8	4	9,7	2,0	0,04	1,5
+14	partager	0	8	4	9,7	2,0	0,04	1,5
+15	toujours	0	8	4	9,7	2,0	0,04	1,5
+16	famille	0	8	4	9,7	2,0	0,04	1,5
+17	désirer	0	8	4	9,7	2,0	0,04	1,5
+18	à_la_folie	0	6	3	9,3	2,0	0,03	1,5
+19	donner	0	6	3	9,3	2,0	0,03	1,5
+20	quelqu'un	0	6	3	9,3	2,0	0,03	1,5
+21	jouir	0	6	3	9,3	2,0	0,03	1,5
+22	aimer	0	8	318	8,7	-4,3	-1,0	-1,0

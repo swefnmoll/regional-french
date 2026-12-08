@@ -1,0 +1,46 @@
+Source	GraphColl collocates
+Headless	false
+Corpus	Belgique_aimer.txt
+Subcorpus	whole corpus
+Subcorpus grammar tokens	896
+Subcorpus texts	1
+Unit	word (lowercase)
+Collocation window	L1-R1
+Query	aimer
+Expanded query	aimer
+Frequency	443
+Relative frequency (per 1M)	494419.64285714284
+Range	1
+Collocates	148
+Filter	"Freq. (collocation)"=numberRange(5.0, Infinity) & "Log Dice"=numberRange(6.0, Infinity, NaN)
+Filtered collocates	24
+Table rows	24
+Sorting	Log Dice (descending)
+Decimal separator	,
+Grouping separator	 
+--------------------------------------------------
+No.	Collocate	Distribution	Freq. (collocation)	Freq. (subcorpus)	Log Dice	MI	Delta P1	Delta P2
+1	amour	-0,02	153	78	13,2	2,0	0,5	1,6
+2	adorer	0	78	39	12,4	2,0	0,3	1,6
+3	haïr	0	60	30	12,0	2,0	0,2	1,6
+4	détester	0	56	28	11,9	2,0	0,2	1,6
+5	cœur	0	36	18	11,3	2,0	0,1	1,5
+6	donner	0	26	13	10,9	2,0	0,09	1,5
+7	apprécier	0	24	12	10,8	2,0	0,08	1,5
+8	bonheur	0	18	9	10,3	2,0	0,06	1,5
+9	famille	0	18	9	10,3	2,0	0,06	1,5
+10	vie	0	16	8	10,2	2,0	0,05	1,5
+11	son_prochain	0	16	8	10,2	2,0	0,05	1,5
+12	vivre	0	14	7	10,0	2,0	0,05	1,5
+13	souffrir	0	10	5	9,5	2,0	0,03	1,5
+14	à_la_folie	0	10	5	9,5	2,0	0,03	1,5
+15	passion	0	10	5	9,5	2,0	0,03	1,5
+16	être	0	8	4	9,2	2,0	0,03	1,5
+17	amoureux	0	8	4	9,2	2,0	0,03	1,5
+18	toujours	0	8	4	9,2	2,0	0,03	1,5
+19	mourir	0	8	4	9,2	2,0	0,03	1,5
+20	partager	0	6	3	8,8	2,0	0,02	1,5
+21	bien	0	6	3	8,8	2,0	0,02	1,5
+22	chérir	0	6	3	8,8	2,0	0,02	1,5
+23	la_vie	0	6	3	8,8	2,0	0,02	1,5
+24	heureux	0	6	3	8,8	2,0	0,02	1,5

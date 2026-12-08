@@ -1,0 +1,589 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="Belgique">
+    <stimulus name="esprit">
+      <reaction type="singleword" frequency="50" head_word="âme">
+        <text>âme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="34" head_word="corps">
+        <text>corps</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="28" head_word="fantôme">
+        <text>fantôme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="24" head_word="pensée">
+        <text>pensée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="17" head_word="cerveau">
+        <text>cerveau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="16" head_word="humour">
+        <text>humour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="intelligence">
+        <text>intelligence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="sain">
+        <text>sain</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="14" head_word="vif">
+        <text>vif</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="10" head_word="saint">
+        <text>saint</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="8" head_word="esprit" deprel_group="nsubj">
+        <text>es-tu_là?</text>
+        <pos_sequence>NOUN PRON ADV PUNCT</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nsubj, head-текст: es</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="libre">
+        <text>libre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="malin">
+        <text>malin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="clair">
+        <text>clair</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="critique">
+        <text>critique</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="tête">
+        <text>tête</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="ouvert">
+        <text>ouvert</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="penser">
+        <text>penser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="rebelle">
+        <text>rebelle</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="spirituel">
+        <text>spirituel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="tranquille">
+        <text>tranquille</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="abstrait">
+        <text>abstrait</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="brillant">
+        <text>brillant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="connaissance">
+        <text>connaissance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="conscience">
+        <text>conscience</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="dieu">
+        <text>dieu</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="liberté">
+        <text>liberté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="matière">
+        <text>matière</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="sel">
+        <text>sel</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="tordu">
+        <text>tordu</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="vagabond">
+        <text>vagabond</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="équipe">
+        <text>équipe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="chagrin">
+        <text>chagrin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="criminel">
+        <text>criminel</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="sel" deprel_group="nmod">
+        <text>de_sel</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: sel (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="drôle">
+        <text>drôle</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="fin">
+        <text>fin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="idée">
+        <text>idée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="invisible">
+        <text>invisible</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mental">
+        <text>mental</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mentalité">
+        <text>mentalité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mémoire">
+        <text>mémoire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="pensées">
+        <text>pensées</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="réflexion">
+        <text>réflexion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="réfléchir">
+        <text>réfléchir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="rêve">
+        <text>rêve</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="esprit" deprel_group="nmod">
+        <text>saint_esprit</text>
+        <pos_sequence>ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="subtil">
+        <text>subtil</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="esprit" deprel_group="nmod">
+        <text>un_esprit_sain_dans_un_corps_sain</text>
+        <pos_sequence>DET NOUN ADJ ADP DET NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="vêtements">
+        <text>vêtements</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="état">
+        <text>état</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bon">
+        <text>bon</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="boutique">
+        <text>boutique</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="calme">
+        <text>calme</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="comprendre">
+        <text>comprendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="coquin">
+        <text>coquin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="croyance">
+        <text>croyance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cœur">
+        <text>cœur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="d'équipe">
+        <text>d'équipe</text>
+        <pos_sequence>ADP</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bottine" deprel_group="nmod">
+        <text>de_bottine</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: bottine (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="corps" deprel_group="nmod">
+        <text>de_corps</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: corps (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="synthèse" deprel_group="nmod">
+        <text>de_synthèse</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: synthèse (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="village" deprel_group="nmod">
+        <text>de_village</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: village (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="divin">
+        <text>divin</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="don">
+        <text>don</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="soir" deprel_group="nmod">
+        <text>du_soir</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: soir (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="déchainé">
+        <text>déchainé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="détendu">
+        <text>détendu</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="alerte" deprel_group="nmod">
+        <text>en_alerte</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: alerte (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="errant">
+        <text>errant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="esprit" deprel_group="nmod">
+        <text>esprit_critique</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="esprit" deprel_group="nmod">
+        <text>esprit_de_compétition</text>
+        <pos_sequence>NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="esprit" deprel_group="nmod">
+        <text>esprit_sain_dans_un_corps_sain</text>
+        <pos_sequence>NOUN ADJ ADP DET NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="esprit" deprel_group="nmod">
+        <text>esprit_tordu</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: esprit (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="esprits" deprel_group="nmod">
+        <text>esprits_divins</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: esprits (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fantômes">
+        <text>fantômes</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fermé">
+        <text>fermé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fertile">
+        <text>fertile</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="finesse">
+        <text>finesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="frappeur">
+        <text>frappeur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fugace">
+        <text>fugace</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="futé">
+        <text>futé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="grand">
+        <text>grand</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="hanté">
+        <text>hanté</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="humeur">
+        <text>humeur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="imaginaire">
+        <text>imaginaire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="imagination">
+        <text>imagination</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="immatériel">
+        <text>immatériel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="important">
+        <text>important</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="inexpliqué">
+        <text>inexpliqué</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="intellect">
+        <text>intellect</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="interpréter">
+        <text>interpréter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="intime">
+        <text>intime</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="joie">
+        <text>joie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="levant">
+        <text>levant</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="magasin">
+        <text>magasin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="magie">
+        <text>magie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="main">
+        <text>main</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="malveillant">
+        <text>malveillant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maléfique">
+        <text>maléfique</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="marque" deprel_group="acl">
+        <text>marque_d'habits</text>
+        <pos_sequence>VERB ADP NOUN</pos_sequence>
+        <explanation>Головное слово: marque (VERB), deprel: acl, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mauvais">
+        <text>mauvais</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mien">
+        <text>mien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mind">
+        <text>mind</text>
+        <pos_sequence>X</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="moqueur">
+        <text>moqueur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mort">
+        <text>mort</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ouverture">
+        <text>ouverture</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pense">
+        <text>pense</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="personnalité">
+        <text>personnalité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="personnel">
+        <text>personnel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="perspicace">
+        <text>perspicace</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="philosophique">
+        <text>philosophique</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="pris">
+        <text>pris</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="psychologie">
+        <text>psychologie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="puissant">
+        <text>puissant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rencontre">
+        <text>rencontre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="repos">
+        <text>repos</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="revenant">
+        <text>revenant</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="répartie">
+        <text>répartie</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sage">
+        <text>sage</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sagesse">
+        <text>sagesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="sain" deprel_group="amod">
+        <text>sain_dans_un_corps_sain</text>
+        <pos_sequence>ADJ ADP DET NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: sain (ADJ), deprel: amod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="santé">
+        <text>santé</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sens">
+        <text>sens</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sensation">
+        <text>sensation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="simple">
+        <text>simple</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="songe">
+        <text>songe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soul">
+        <text>soul</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="spirite">
+        <text>spirite</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="spiritualité">
+        <text>spiritualité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="transcendance">
+        <text>transcendance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="travailler">
+        <text>travailler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="trait" deprel_group="nmod">
+        <text>un_trait_d'esprit</text>
+        <pos_sequence>DET NOUN ADP NOUN</pos_sequence>
+        <explanation>Головное слово: trait (NOUN), deprel: nmod, head-текст: esprit</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vapeur">
+        <text>vapeur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vivacité">
+        <text>vivacité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="zen">
+        <text>zen</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ébullition">
+        <text>ébullition</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="étroit">
+        <text>étroit</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="éveillé">
+        <text>éveillé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

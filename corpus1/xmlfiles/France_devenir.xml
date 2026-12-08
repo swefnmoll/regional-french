@@ -1,0 +1,652 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="France">
+    <stimulus name="devenir">
+      <reaction type="singleword" frequency="89" head_word="grandir">
+        <text>grandir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="69" head_word="être">
+        <text>être</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="46" head_word="changer">
+        <text>changer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="42" head_word="futur">
+        <text>futur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="35" head_word="avenir">
+        <text>avenir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="25" head_word="évoluer">
+        <text>évoluer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="24" head_word="grand">
+        <text>grand</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="21" head_word="quelqu'un">
+        <text>quelqu'un</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="16" head_word="transformer">
+        <text>transformer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="12" head_word="vieux">
+        <text>vieux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="célèbre">
+        <text>célèbre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="adulte">
+        <text>adulte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="changement">
+        <text>changement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="meilleur">
+        <text>meilleur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="paraitre">
+        <text>paraitre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="métier">
+        <text>métier</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="rester">
+        <text>rester</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="évolution">
+        <text>évolution</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="accomplir">
+        <text>accomplir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="fou">
+        <text>fou</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="homme">
+        <text>homme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="4" head_word="transformer" deprel_group="xcomp">
+        <text>se_transformer</text>
+        <pos_sequence>PRON VERB</pos_sequence>
+        <explanation>Головное слово: transformer (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="soi">
+        <text>soi</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="transformation">
+        <text>transformation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="avancer">
+        <text>avancer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="destin">
+        <text>destin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="devenir" deprel_group="advcl">
+        <text>en_devenir</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: advcl, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="espoir">
+        <text>espoir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="homme" deprel_group="obj">
+        <text>un_homme</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: homme (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="vieillir">
+        <text>vieillir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="vivre">
+        <text>vivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="vouloir">
+        <text>vouloir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="advenir">
+        <text>advenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="aller">
+        <text>aller</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="ambition">
+        <text>ambition</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="carrière">
+        <text>carrière</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="construire">
+        <text>construire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="croitre">
+        <text>croitre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="femme">
+        <text>femme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="médecin">
+        <text>médecin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="penser">
+        <text>penser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="profession">
+        <text>profession</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="riche">
+        <text>riche</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="rêve">
+        <text>rêve</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="réaliser" deprel_group="xcomp">
+        <text>se_réaliser</text>
+        <pos_sequence>PRON VERB</pos_sequence>
+        <explanation>Головное слово: réaliser (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="star">
+        <text>star</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="travailler">
+        <text>travailler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="venir">
+        <text>venir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aboutir">
+        <text>aboutir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="accomplissement">
+        <text>accomplissement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aimer">
+        <text>aimer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="arriver">
+        <text>arriver</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="atteindre" deprel_group="xcomp">
+        <text>atteindre_un_but</text>
+        <pos_sequence>VERB DET NOUN</pos_sequence>
+        <explanation>Головное слово: atteindre (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="autonomie">
+        <text>autonomie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="autre">
+        <text>autre</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="chose" deprel_group="obj">
+        <text>autre_chose</text>
+        <pos_sequence>ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: chose (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="beau">
+        <text>beau</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bon">
+        <text>bon</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="but">
+        <text>but</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="est" deprel_group="cop">
+        <text>c'est_bien</text>
+        <pos_sequence>VERB PRON AUX</pos_sequence>
+        <explanation>Головное слово: est (AUX), deprel: cop, head-текст: bien</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="ce" deprel_group="obj">
+        <text>ce_qu'on_veut</text>
+        <pos_sequence>PRON PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: ce (PRON), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="ce" deprel_group="obj">
+        <text>ce_que_tu_es</text>
+        <pos_sequence>PRON PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: ce (PRON), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="ce" deprel_group="obj">
+        <text>ce_que_tu_es_(Nietzche)</text>
+        <pos_sequence>PRON PRON PRON AUX PUNCT PROPN PUNCT</pos_sequence>
+        <explanation>Головное слово: ce (PRON), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chemin">
+        <text>chemin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chèvre">
+        <text>chèvre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="con" deprel_group="obj">
+        <text>con_comme_un_vieux_con</text>
+        <pos_sequence>NOUN ADP DET ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: con (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="contente">
+        <text>contente</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="conversion">
+        <text>conversion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="croissance">
+        <text>croissance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cycle">
+        <text>cycle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="demain">
+        <text>demain</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="demeurer">
+        <text>demeurer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="destinée">
+        <text>destinée</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="xcomp">
+        <text>devenir_grand</text>
+        <pos_sequence>VERB ADJ</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="xcomp">
+        <text>devenir_quelqu'un</text>
+        <pos_sequence>VERB PRON</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="xcomp">
+        <text>devenir_soi-même</text>
+        <pos_sequence>VERB PRON</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="xcomp">
+        <text>devenir_vieux</text>
+        <pos_sequence>VERB ADJ</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="deviens" deprel_group="xcomp">
+        <text>deviens_ce_que_tu_es</text>
+        <pos_sequence>VERB PRON PRON PRON VERB</pos_sequence>
+        <explanation>Головное слово: deviens (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="xcomp">
+        <text>deviens_un_homme,_mon_fils</text>
+        <pos_sequence>VERB DET NOUN PUNCT DET NOUN</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: xcomp, head-текст: deviens</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="devin">
+        <text>devin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="devoir">
+        <text>devoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dire">
+        <text>dire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="développer">
+        <text>développer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="enfance">
+        <text>enfance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="enfant">
+        <text>enfant</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="engendrer">
+        <text>engendrer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="exister">
+        <text>exister</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="gentil">
+        <text>gentil</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="gros">
+        <text>gros</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="heureux">
+        <text>heureux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="incertitude">
+        <text>incertitude</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="loin">
+        <text>loin</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="magique">
+        <text>magique</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="maintenant">
+        <text>maintenant</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="malade">
+        <text>malade</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mannequin">
+        <text>mannequin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="membre">
+        <text>membre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mimétisme">
+        <text>mimétisme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mort">
+        <text>mort</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="métamorphose">
+        <text>métamorphose</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="nourrir">
+        <text>nourrir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="objectif">
+        <text>objectif</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partir">
+        <text>partir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="patient">
+        <text>patient</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="persévérance">
+        <text>persévérance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poursuivre">
+        <text>poursuivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="poussière">
+        <text>poussière</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="progresser">
+        <text>progresser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="progression">
+        <text>progression</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="progrès">
+        <text>progrès</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="projet">
+        <text>projet</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="projeter">
+        <text>projeter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="projets">
+        <text>projets</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="quand">
+        <text>quand</text>
+        <pos_sequence>SCONJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="quelqu'un" deprel_group="obj">
+        <text>quelqu'un_d'autre</text>
+        <pos_sequence>PRON ADP PRON</pos_sequence>
+        <explanation>Головное слово: quelqu'un (PRON), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="quelqu'un" deprel_group="obj">
+        <text>quelqu'un_de_bien</text>
+        <pos_sequence>PRON ADP ADV</pos_sequence>
+        <explanation>Головное слово: quelqu'un (PRON), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="quoi!">
+        <text>quoi!</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rauque">
+        <text>rauque</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rechercher">
+        <text>rechercher</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="reconnaissance">
+        <text>reconnaissance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="redevenir">
+        <text>redevenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="revenir">
+        <text>revenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rien">
+        <text>rien</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="résultat">
+        <text>résultat</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="réussir">
+        <text>réussir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rêver">
+        <text>rêver</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'accomplir">
+        <text>s'accomplir</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'améliorer">
+        <text>s'améliorer</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'épanouir">
+        <text>s'épanouir</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sale">
+        <text>sale</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="savant">
+        <text>savant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="concrétiser" deprel_group="xcomp">
+        <text>se_concrétiser</text>
+        <pos_sequence>PRON VERB</pos_sequence>
+        <explanation>Головное слово: concrétiser (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sembler">
+        <text>sembler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sensible">
+        <text>sensible</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sentimental">
+        <text>sentimental</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="serein">
+        <text>serein</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="soi-même">
+        <text>soi-même</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sort">
+        <text>sort</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="souhait">
+        <text>souhait</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="souhaiter">
+        <text>souhaiter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="toujours">
+        <text>toujours</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="advcl">
+        <text>tu_deviens_chiant</text>
+        <pos_sequence>VERB PRON ADJ</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: advcl, head-текст: deviens</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="jour" deprel_group="obj">
+        <text>un_jour</text>
+        <pos_sequence>DET NOUN</pos_sequence>
+        <explanation>Головное слово: jour (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="personne" deprel_group="obj">
+        <text>une_grande_personne</text>
+        <pos_sequence>DET ADJ NOUN</pos_sequence>
+        <explanation>Головное слово: personne (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="star" deprel_group="obj">
+        <text>une_star_en_devenir</text>
+        <pos_sequence>DET NOUN ADP VERB</pos_sequence>
+        <explanation>Головное слово: star (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="épanouir">
+        <text>épanouir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="état" deprel_group="obj">
+        <text>état_futur</text>
+        <pos_sequence>NOUN ADJ</pos_sequence>
+        <explanation>Головное слово: état (NOUN), deprel: obj, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="études">
+        <text>études</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="autre" deprel_group="xcomp">
+        <text>être_autre</text>
+        <pos_sequence>AUX PRON</pos_sequence>
+        <explanation>Головное слово: autre (PRON), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="train" deprel_group="xcomp">
+        <text>être_en_train_de</text>
+        <pos_sequence>AUX ADP NOUN ADP</pos_sequence>
+        <explanation>Головное слово: train (NOUN), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="xcomp">
+        <text>être_et_avoir_été</text>
+        <pos_sequence>AUX CCONJ AUX AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="paraitre" deprel_group="xcomp">
+        <text>être_paraitre_sembler...</text>
+        <pos_sequence>AUX VERB VERB PUNCT</pos_sequence>
+        <explanation>Головное слово: paraitre (VERB), deprel: xcomp, head-текст: devenir</explanation>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>

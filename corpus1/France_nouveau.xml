@@ -1,0 +1,746 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <country name="France">
+    <stimulus name="nouveau">
+      <reaction type="singleword" frequency="88" head_word="neuf">
+        <text>neuf</text>
+        <pos_sequence>NUM</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="83" head_word="ancien">
+        <text>ancien</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="64" head_word="vieux">
+        <text>vieux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="21" head_word="né">
+        <text>né</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="16" head_word="récent">
+        <text>récent</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="15" head_word="jeune">
+        <text>jeune</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="10" head_word="changement">
+        <text>changement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="10" head_word="inconnu">
+        <text>inconnu</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="beau">
+        <text>beau</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="9" head_word="venu">
+        <text>venu</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="découverte">
+        <text>découverte</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="8" head_word="nouveauté">
+        <text>nouveauté</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="7" head_word="nouvelle">
+        <text>nouvelle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="brillant">
+        <text>brillant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="neo">
+        <text>neo</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="printemps">
+        <text>printemps</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="monde">
+        <text>monde</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="new">
+        <text>new</text>
+        <pos_sequence>X</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="vin">
+        <text>vin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="Beaujolais">
+        <text>Beaujolais</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="excitation">
+        <text>excitation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="innovation">
+        <text>innovation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="inédit">
+        <text>inédit</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="jeu">
+        <text>jeu</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="mode">
+        <text>mode</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="renouveau">
+        <text>renouveau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="cadeau">
+        <text>cadeau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="découvrir">
+        <text>découvrir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="espoir">
+        <text>espoir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="frais">
+        <text>frais</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="jour">
+        <text>jour</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="naissance">
+        <text>naissance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="nouveau-né">
+        <text>nouveau-né</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="actuel">
+        <text>actuel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="bébé">
+        <text>bébé</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="chemin">
+        <text>chemin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="curiosité">
+        <text>curiosité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="débutant">
+        <text>débutant</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="départ">
+        <text>départ</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="enfin">
+        <text>enfin</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="excitant">
+        <text>excitant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="innovant">
+        <text>innovant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="intéressant">
+        <text>intéressant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="nouveau" deprel_group="advmod">
+        <text>jamais_vu</text>
+        <pos_sequence>ADJ ADV</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: advmod, head-текст: vu</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="matin">
+        <text>matin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="moderne">
+        <text>moderne</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="méfiance">
+        <text>méfiance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="petit">
+        <text>petit</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="peur">
+        <text>peur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="propre">
+        <text>propre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="nouveau" deprel_group="amod">
+        <text>société_de_consommation</text>
+        <pos_sequence>ADJ ADP NOUN</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: société</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="surprise">
+        <text>surprise</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="testament">
+        <text>testament</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="découvrir" deprel_group="advcl">
+        <text>à_découvrir</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: découvrir (VERB), deprel: advcl, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>Beaujolais_nouveau</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: Beaujolais</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="abimé">
+        <text>abimé</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="achat">
+        <text>achat</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="acheter">
+        <text>acheter</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="air">
+        <text>air</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="apparition">
+        <text>apparition</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="apprendre">
+        <text>apprendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="appréhender">
+        <text>appréhender</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="appréhension">
+        <text>appréhension</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="argent">
+        <text>argent</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>art_nouveau</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: art</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attirance">
+        <text>attirance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attraction">
+        <text>attraction</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attrait">
+        <text>attrait</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="bienvenu">
+        <text>bienvenu</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="blanc">
+        <text>blanc</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="brut">
+        <text>brut</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="advcl">
+        <text>c'est_nouveau,_ça_vient_de_sortir_!</text>
+        <pos_sequence>ADJ PRON AUX PUNCT PRON VERB ADP VERB PUNCT</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: advcl, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="cahier">
+        <text>cahier</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="calendrier">
+        <text>calendrier</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="camarade">
+        <text>camarade</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="casser">
+        <text>casser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="centre">
+        <text>centre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chance">
+        <text>chance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="charmant">
+        <text>charmant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="choc">
+        <text>choc</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chose">
+        <text>chose</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chouette">
+        <text>chouette</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="classe">
+        <text>classe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="jour" deprel_group="obl:mod">
+        <text>comme_chaque_jour</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: jour (NOUN), deprel: obl:mod, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="compagnon">
+        <text>compagnon</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="concept">
+        <text>concept</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="consommation">
+        <text>consommation</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="copain">
+        <text>copain</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="costume">
+        <text>costume</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="création">
+        <text>création</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="créer">
+        <text>créer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="curieux">
+        <text>curieux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="cœur" deprel_group="obl:mod">
+        <text>de_cœur</text>
+        <pos_sequence>ADP NOUN</pos_sequence>
+        <explanation>Головное слово: cœur (NOUN), deprel: obl:mod, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>dernier_cri</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: cri</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="différent">
+        <text>différent</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="début">
+        <text>début</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="défi">
+        <text>défi</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="démodé">
+        <text>démodé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="dépassé">
+        <text>dépassé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="emballage">
+        <text>emballage</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="devenir" deprel_group="advcl">
+        <text>en_devenir</text>
+        <pos_sequence>ADP VERB</pos_sequence>
+        <explanation>Головное слово: devenir (VERB), deprel: advcl, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="advcl">
+        <text>en_est-on_sûr_?</text>
+        <pos_sequence>ADJ PRON AUX PRON PUNCT</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: advcl, head-текст: sûr</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="encore" deprel_group="advmod">
+        <text>encore_!</text>
+        <pos_sequence>ADV PUNCT</pos_sequence>
+        <explanation>Головное слово: encore (ADV), deprel: advmod, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="enfant">
+        <text>enfant</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="essai">
+        <text>essai</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="essayer">
+        <text>essayer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fraicheur">
+        <text>fraicheur</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="histoire">
+        <text>histoire</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="iPhone">
+        <text>iPhone</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="idée">
+        <text>idée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="longtemps" deprel_group="advmod">
+        <text>il_y_a_bien_longtemps</text>
+        <pos_sequence>PRON PRON VERB ADV ADV</pos_sequence>
+        <explanation>Головное слово: longtemps (ADV), deprel: advmod, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="innocent">
+        <text>innocent</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="intérêt">
+        <text>intérêt</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="joie">
+        <text>joie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="journal">
+        <text>journal</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="magasin">
+        <text>magasin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="manteau">
+        <text>manteau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mieux">
+        <text>mieux</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="modernité">
+        <text>modernité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="modèle">
+        <text>modèle</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="noob">
+        <text>noob</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>nouveau_livre</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: livre</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="advmod">
+        <text>nouveau_né</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: advmod, head-текст: né</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>nouveau_testament</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: testament</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>nouveaux_amis</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: amis</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>nouvelle_vague</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: vague</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="novateur">
+        <text>novateur</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="néologisme">
+        <text>néologisme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="occasion">
+        <text>occasion</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="opportunité">
+        <text>opportunité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="original">
+        <text>original</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ours">
+        <text>ours</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ouvrir">
+        <text>ouvrir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="partir">
+        <text>partir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="passé">
+        <text>passé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plaisir">
+        <text>plaisir</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>pomme_de_terre</text>
+        <pos_sequence>ADJ ADP NOUN</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: pomme</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="premier">
+        <text>premier</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="progrès?">
+        <text>progrès?</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="promesse">
+        <text>promesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="prudence">
+        <text>prudence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="question">
+        <text>question</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="relatif">
+        <text>relatif</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="remplacement">
+        <text>remplacement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="rentrée">
+        <text>rentrée</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="revenir">
+        <text>revenir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="revivre">
+        <text>revivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="riche">
+        <text>riche</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="richesse">
+        <text>richesse</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="réveil">
+        <text>réveil</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="saison">
+        <text>saison</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="schéma">
+        <text>schéma</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sol">
+        <text>sol</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="stimulant">
+        <text>stimulant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="surprenant">
+        <text>surprenant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="toujours">
+        <text>toujours</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="neuf" deprel_group="amod">
+        <text>tout_neuf</text>
+        <pos_sequence>ADV ADJ</pos_sequence>
+        <explanation>Головное слово: neuf (ADJ), deprel: amod, head-текст: nouveau</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="travail">
+        <text>travail</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="advmod">
+        <text>très_intéressant</text>
+        <pos_sequence>ADJ ADV</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: advmod, head-текст: intéressant</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>un_jour_nouveau</text>
+        <pos_sequence>ADJ DET ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: jour</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="user">
+        <text>user</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vent">
+        <text>vent</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vert">
+        <text>vert</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vierge">
+        <text>vierge</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="nouveau" deprel_group="amod">
+        <text>vin_nouveau</text>
+        <pos_sequence>ADJ ADJ</pos_sequence>
+        <explanation>Головное слово: nouveau (ADJ), deprel: amod, head-текст: vin</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="voisin">
+        <text>voisin</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vélo">
+        <text>vélo</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vêtement">
+        <text>vêtement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vêtements">
+        <text>vêtements</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="youpi">
+        <text>youpi</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="école">
+        <text>école</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="écolier">
+        <text>écolier</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="élastique">
+        <text>élastique</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="étonnement">
+        <text>étonnement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="étourdissant">
+        <text>étourdissant</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="évolution">
+        <text>évolution</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="évènement">
+        <text>évènement</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+    </stimulus>
+  </country>
+</catalog>
