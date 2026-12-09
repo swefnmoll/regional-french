@@ -22,9 +22,32 @@
     }
     h1 { font-size: 1.45rem; margin: 0 0 .3rem; color: #3d2b2b; }
     .subtitle {
-        display: flex; align-items: center; gap: .5rem;
-        font-size: .95rem; color: #8a7373; margin-bottom: 1.4rem;
-    }
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    font-size: .95rem;
+    color: #8a7373;
+    margin-bottom: 1.4rem;
+}
+.country-label {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+}
+.back-link {
+    font-size: .88rem;
+    font-weight: 600;
+    color: #8a7373;
+    text-decoration: none;
+    padding: .3rem .6rem;
+    border-radius: 8px;
+    transition: color .15s ease, background .15s ease;
+}
+.back-link:hover {
+    color: #3d2b2b;
+    background: #f5dede;
+}
     .country-select {
         font: inherit; font-size: .9rem; padding: .3rem .6rem;
         border: 1px solid #e8c5c5; border-radius: 8px;
@@ -81,14 +104,17 @@
 <div class="container">
   <h1>{{ stimulus }}</h1>
     <form class="subtitle">
+    <span class="country-label">
         Страна:
         <select class="country-select" id="countrySelect">
-            <option value="France"      {% if country == 'France'      %}selected{% endif %}>Франция</option>
-            <option value="Belgique"     {% if country == 'Belgique'     %}selected{% endif %}>Бельгия</option>
-            <option value="Canada"      {% if country == 'Canada'      %}selected{% endif %}>Канада</option>
-            <option value="Suisse" {% if country == 'Suisse' %}selected{% endif %}>Швейцария</option>
+            <option value="france"      {% if country == 'france'      %}selected{% endif %}>Франция</option>
+            <option value="belgium"     {% if country == 'belgium'     %}selected{% endif %}>Бельгия</option>
+            <option value="canada"      {% if country == 'canada'      %}selected{% endif %}>Канада</option>
+            <option value="switzerland" {% if country == 'switzerland' %}selected{% endif %}>Швейцария</option>
         </select>
-    </form>
+    </span>
+    <a href="{{ url_for('catalog_page') }}" class="back-link">&larr; В каталог</a>
+</form>
 
     <div id="graph"></div>
     <p class="graph-hint">Размер круга — частота реакции, длина ребра обратно пропорциональна частоте (частые реакции ближе к стимулу). Граф можно перетаскивать и масштабировать.</p>
@@ -136,70 +162,92 @@
     });
 
     (function () {
-        const nodesRaw = {{ graph_nodes | tojson }};
-        const edgesRaw = {{ graph_edges | tojson }};
-        if (!nodesRaw.length) return;
+    const nodesRaw = {{ graph_nodes | tojson }};
+    const edgesRaw = {{ graph_edges | tojson }};
+    if (!nodesRaw.length) return;
 
-        const maxFreq = Math.max(1, ...nodesRaw.filter(n => n.freq).map(n => n.freq));
+    const maxFreq = Math.max(1, ...nodesRaw.filter(n => n.freq).map(n => n.freq));
 
-        const nodes = new vis.DataSet(nodesRaw.map(n => {
-    const isCenter = !!n.center;
-    const scale = n.freq ? 0.5 + 0.5 * (n.freq / maxFreq) : 1;
-    // Было: центр 34, листья 12..34. Стало: центр 24, листья 6..18.
-    const size = isCenter ? 24 : Math.round(6 + 12 * scale);
-    return {
-        id: n.id,
-        label: n.label,
-        value: n.freq || 1,
-        shape: isCenter ? 'star' : 'dot',
-        size: size,
-        font: {
-            size: isCenter ? 24 : 18,
-            face: 'Segoe UI, Roboto, Arial',
-            bold: isCenter ? { color: '#3730a3' } : false,
-            color: isCenter ? '#3730a3' : '#1f2937',
-            strokeWidth: 3,
-            strokeColor: '#ffffff'
-        },
-        color: isCenter
-            ? { background: '#4f46e5', border: '#312e81' }
-            : {
-                background: '#8b5cf6',
-                border: '#6366f1',
-                highlight: { background: '#a78bfa', border: '#4f46e5' }
+    const nodes = new vis.DataSet(nodesRaw.map(n => {
+        const isCenter = !!n.center;
+        const scale = n.freq ? 0.5 + 0.5 * (n.freq / maxFreq) : 1;
+        const size = isCenter ? 24 : Math.round(6 + 12 * scale);
+        // Подпись: слово + частота в скобках
+        const label = n.freq ? n.label + ' (' + n.freq + ')' : n.label;
+        return {
+            id: n.id,
+            label: label,
+            value: n.freq || 1,
+            shape: isCenter ? 'star' : 'dot',
+            size: size,
+            font: {
+                size: isCenter ? 16 : 11,
+                face: 'Segoe UI, Roboto, Arial',
+                bold: isCenter ? { color: '#ffffff' } : false,
+                color: isCenter ? '#ffffff' : '#3d2b2b',
+                strokeWidth: 3,
+                strokeColor: '#ffffff'
             },
-        borderWidth: isCenter ? 2 : 1.5
-    };
-}));
-
-        const edges = new vis.DataSet(edgesRaw.map(e => ({
-            from: e.from,
-            to: e.to,
-            length: e.length,
-            width: e.width,
-            color: { color: 'rgba(99,102,241,0.45)', highlight: '#4f46e5' },
-            smooth: false
-        })));
-
-        const container = document.getElementById('graph');
-        const data = { nodes, edges };
-        const options = {
-            physics: {
-                enabled: true,
-                barnesHut: {
-                    gravitationalConstant: -6000,
-                    centralGravity: 0.25,
-                    springLength: 120,
-                    springConstant: 0.03,
-                    damping: 0.15
+            color: isCenter
+                ? { background: '#3d2b2b', border: '#3d2b2b' }
+                : {
+                    background: '#ffffff',
+                    border: '#c9a9a9',
+                    highlight: { background: '#f5dede', border: '#3d2b2b' }
                 },
-                stabilization: { iterations: 300 }
-            },
-            interaction: { hover: true, tooltipDelay: 150, navigationButtons: false },
-            layout: { improvedLayout: true }
+            borderWidth: isCenter ? 2 : 1.5,
+            // Всплывающая подсказка
+            title: n.freq
+                ? `${n.label}\nЧастота: ${n.freq}`
+                : n.label
         };
-        new vis.Network(container, data, options);
-    })();
+    }));
+
+    const edges = new vis.DataSet(edgesRaw.map(e => ({
+        from: e.from,
+        to: e.to,
+        length: e.length,
+        width: e.width,
+        color: { color: 'rgba(61,43,43,0.35)', highlight: '#3d2b2b' },
+        smooth: false
+    })));
+
+    const container = document.getElementById('graph');
+    const data = { nodes, edges };
+    const options = {
+        physics: {
+            enabled: true,
+            barnesHut: {
+                gravitationalConstant: -6000,
+                centralGravity: 0.25,
+                springLength: 120,
+                springConstant: 0.03,
+                damping: 0.15
+            },
+            stabilization: { iterations: 300 }
+        },
+        interaction: {
+            hover: true,
+            tooltipDelay: 150,
+            navigationButtons: false
+        },
+        layout: { improvedLayout: true }
+    };
+    const network = new vis.Network(container, data, options);
+
+    // При клике по узлу — короткий всплеск размера и подсказка через alert/overlay
+    network.on('click', function (params) {
+        if (params.nodes.length === 0) return;
+        const id = params.nodes[0];
+        const node = nodes.get(id);
+        if (!node || !node.value || id === '__stimulus__') return;
+
+        // Анимация «пульса»
+        const baseSize = node.size;
+        nodes.update({ id: id, size: baseSize * 1.35 });
+        setTimeout(() => nodes.update({ id: id, size: baseSize }), 250);
+    });
+})();
 </script>
 </body>
 </html>
