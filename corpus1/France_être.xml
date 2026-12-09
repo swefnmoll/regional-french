@@ -2,540 +2,540 @@
 <catalog>
   <country name="France">
     <stimulus name="être">
-      <reaction type="singleword" frequency="0" head_word="Hamlet">
-        <text>Hamlet</text>
-        <pos_sequence>PROPN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="Nous">
-        <text>Nous</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="Shakespeare">
-        <text>Shakespeare</text>
-        <pos_sequence>PROPN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="aimer">
-        <text>aimer</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="aimé">
-        <text>aimé</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="aimée">
-        <text>aimée</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="amorphe">
-        <text>amorphe</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="amoureux">
-        <text>amoureux</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="attendre">
-        <text>attendre</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="lit" deprel_group="obl:arg">
-        <text>au_lit</text>
-        <pos_sequence>ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: lit (NOUN), deprel: obl:arg, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="autrui">
-        <text>autrui</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="avoir">
+      <reaction type="singleword" frequency="183" head_word="avoir">
         <text>avoir</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="avoir" deprel_group="aux:tense">
-        <text>avoir_été</text>
-        <pos_sequence>AUX AUX</pos_sequence>
-        <explanation>Головное слово: avoir (AUX), deprel: aux:tense, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="bien">
-        <text>bien</text>
-        <pos_sequence>INTJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="bien-être">
-        <text>bien-être</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="bien" deprel_group="advmod">
-        <text>bien_dans_sa_peau</text>
-        <pos_sequence>ADV ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: bien (ADV), deprel: advmod, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="certain">
-        <text>certain</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="chose">
-        <text>chose</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="comprendre">
-        <text>comprendre</text>
+      <reaction type="singleword" frequency="48" head_word="vivre">
+        <text>vivre</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="confiance">
-        <text>confiance</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="contente">
-        <text>contente</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>de_bonne_humeur</text>
-        <pos_sequence>AUX ADP ADJ</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: humeur</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="devenir">
-        <text>devenir</text>
+      <reaction type="singleword" frequency="43" head_word="paraitre">
+        <text>paraitre</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="disparaitre">
-        <text>disparaitre</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>en_vie</text>
-        <pos_sequence>AUX ADP</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: vie</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="entier">
-        <text>entier</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="entité">
-        <text>entité</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="envie">
-        <text>envie</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="essence">
-        <text>essence</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="avoir" deprel_group="conj">
-        <text>et_avoir</text>
-        <pos_sequence>CCONJ VERB</pos_sequence>
-        <explanation>Головное слово: avoir (VERB), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="existence">
-        <text>existence</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="exister">
-        <text>exister</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="faire">
-        <text>faire</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="finalité">
-        <text>finalité</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="fou">
-        <text>fou</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="grand">
-        <text>grand</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="heureux">
-        <text>heureux</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="homme">
-        <text>homme</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="humain">
-        <text>humain</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="hêtre">
-        <text>hêtre</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="ici">
-        <text>ici</text>
-        <pos_sequence>ADV</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="ici" deprel_group="advmod">
-        <text>ici_maintenant</text>
-        <pos_sequence>ADV ADV</pos_sequence>
-        <explanation>Головное слово: ici (ADV), deprel: advmod, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="individu">
-        <text>individu</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="reparandum">
-        <text>je_pense_donc_je_suis</text>
-        <pos_sequence>AUX PRON ADV PRON AUX</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: reparandum, head-текст: pense</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="je" deprel_group="nsubj">
-        <text>je_suis</text>
-        <pos_sequence>PRON AUX</pos_sequence>
-        <explanation>Головное слово: je (PRON), deprel: nsubj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>l'expression_de_son_propre_moi</text>
-        <pos_sequence>AUX DET ADP DET ADJ PRON</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: expression</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="libre">
-        <text>libre</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="là">
-        <text>là</text>
-        <pos_sequence>ADV</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="mal">
-        <text>mal</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="mal-être">
-        <text>mal-être</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="mal" deprel_group="advmod">
-        <text>mal_dans_sa_peau</text>
-        <pos_sequence>ADV ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: mal (ADV), deprel: advmod, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="mer">
-        <text>mer</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>mieux_que_paraitre</text>
-        <pos_sequence>AUX SCONJ VERB</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: mieux</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="moi">
-        <text>moi</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="mort">
-        <text>mort</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="naitre">
-        <text>naitre</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="pas" deprel_group="advmod">
-        <text>ne_pas_être</text>
-        <pos_sequence>ADV ADV AUX</pos_sequence>
-        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="non-existence">
-        <text>non-existence</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="néant">
-        <text>néant</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="occupé">
-        <text>occupé</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="avoir" deprel_group="conj">
-        <text>ou_avoir</text>
-        <pos_sequence>CCONJ VERB</pos_sequence>
-        <explanation>Головное слово: avoir (VERB), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="pas" deprel_group="conj">
-        <text>ou_ne_pas</text>
-        <pos_sequence>CCONJ ADV ADV</pos_sequence>
-        <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="zêtre" deprel_group="conj">
-        <text>ou_ne_pas_zêtre</text>
-        <pos_sequence>CCONJ ADV ADV NOUN</pos_sequence>
-        <explanation>Головное слово: zêtre (NOUN), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="pas" deprel_group="conj">
+      <reaction type="multiword" frequency="40" head_word="pas" deprel_group="conj">
         <text>ou_ne_pas_être</text>
         <pos_sequence>CCONJ ADV ADV AUX</pos_sequence>
         <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: être</explanation>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="dislocated">
-        <text>ou_ne_pas_être,_là_est_la_question</text>
-        <pos_sequence>AUX CCONJ ADV ADV AUX PUNCT ADV AUX DET</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: dislocated, head-текст: question</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="conj">
-        <text>ou_ne_pas_être,_telle....</text>
-        <pos_sequence>CCONJ ADV ADV AUX PUNCT ADJ PUNCT</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>ou_ne_pas_être_telle_est_la_question</text>
-        <pos_sequence>AUX CCONJ ADV ADV AUX ADJ AUX DET</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: question</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="pas" deprel_group="conj">
-        <text>ou_pas</text>
-        <pos_sequence>CCONJ ADV</pos_sequence>
-        <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: être</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="paraitre">
-        <text>paraitre</text>
+      <reaction type="singleword" frequency="25" head_word="exister">
+        <text>exister</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="parfait">
-        <text>parfait</text>
+      <reaction type="singleword" frequency="23" head_word="humain">
+        <text>humain</text>
         <pos_sequence>ADJ</pos_sequence>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="pas" deprel_group="advmod">
-        <text>pas_être</text>
-        <pos_sequence>ADV AUX</pos_sequence>
-        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: être</explanation>
+      <reaction type="singleword" frequency="21" head_word="bien">
+        <text>bien</text>
+        <pos_sequence>INTJ</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="passer">
-        <text>passer</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="peau">
-        <text>peau</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="penser">
-        <text>penser</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="personnalité">
-        <text>personnalité</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="personne">
-        <text>personne</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="peut-être">
-        <text>peut-être</text>
-        <pos_sequence>ADV</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="plante">
-        <text>plante</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="plénitude">
-        <text>plénitude</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="prudent">
-        <text>prudent</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="présence">
-        <text>présence</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="présent">
-        <text>présent</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="quelqu'un">
-        <text>quelqu'un</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="recevoir">
-        <text>recevoir</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="relax">
-        <text>relax</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="ressentir">
-        <text>ressentir</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="revivre">
-        <text>revivre</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="s'étirer">
-        <text>s'étirer</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sage">
-        <text>sage</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="savoir">
-        <text>savoir</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>se_battre</text>
-        <pos_sequence>AUX PRON</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: battre</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>se_montrer</text>
-        <pos_sequence>AUX PRON</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: montrer</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="aux:tense">
-        <text>se_sentir_présent</text>
-        <pos_sequence>AUX PRON ADJ</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: aux:tense, head-текст: sentir</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sembler">
-        <text>sembler</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sentir">
-        <text>sentir</text>
-        <pos_sequence>VERB</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sera">
-        <text>sera</text>
-        <pos_sequence>AUX</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="soi">
+      <reaction type="singleword" frequency="15" head_word="soi">
         <text>soi</text>
         <pos_sequence>PRON</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="soi-même">
-        <text>soi-même</text>
-        <pos_sequence>PRON</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>soi_et_l'autre</text>
-        <pos_sequence>AUX CCONJ DET PRON</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: soi</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sois">
-        <text>sois</text>
-        <pos_sequence>INTJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="spirituel">
-        <text>spirituel</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="sympa">
-        <text>sympa</text>
-        <pos_sequence>ADJ</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>telle_est_la_question</text>
-        <pos_sequence>AUX AUX DET NOUN</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: telle</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="temps">
-        <text>temps</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>to_be</text>
-        <pos_sequence>AUX X</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: to</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="tout">
-        <text>tout</text>
-        <pos_sequence>ADV</pos_sequence>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>une_personne</text>
-        <pos_sequence>AUX DET</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: personne</explanation>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="venir">
-        <text>venir</text>
+      <reaction type="singleword" frequency="10" head_word="devenir">
+        <text>devenir</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="verbe">
-        <text>verbe</text>
-        <pos_sequence>NOUN</pos_sequence>
+      <reaction type="multiword" frequency="10" head_word="pas" deprel_group="advmod">
+        <text>ne_pas_être</text>
+        <pos_sequence>ADV ADV AUX</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: être</explanation>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="vie">
-        <text>vie</text>
-        <pos_sequence>NOUN</pos_sequence>
-      </reaction>
-      <reaction type="singleword" frequency="0" head_word="vivant">
+      <reaction type="singleword" frequency="10" head_word="vivant">
         <text>vivant</text>
         <pos_sequence>ADJ</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="vivre">
-        <text>vivre</text>
-        <pos_sequence>VERB</pos_sequence>
+      <reaction type="singleword" frequency="8" head_word="moi">
+        <text>moi</text>
+        <pos_sequence>PRON</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="voir">
-        <text>voir</text>
-        <pos_sequence>VERB</pos_sequence>
+      <reaction type="singleword" frequency="8" head_word="soi-même">
+        <text>soi-même</text>
+        <pos_sequence>PRON</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="vue">
-        <text>vue</text>
+      <reaction type="singleword" frequency="7" head_word="mal-être">
+        <text>mal-être</text>
         <pos_sequence>NOUN</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="vécu">
-        <text>vécu</text>
+      <reaction type="singleword" frequency="6" head_word="Shakespeare">
+        <text>Shakespeare</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="6" head_word="personne">
+        <text>personne</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="bien-être">
+        <text>bien-être</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="heureux">
+        <text>heureux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="5" head_word="savoir">
+        <text>savoir</text>
         <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="écoute" deprel_group="obl:arg">
-        <text>à_l'écoute</text>
-        <pos_sequence>ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: écoute (NOUN), deprel: obl:arg, head-текст: être</explanation>
+      <reaction type="singleword" frequency="4" head_word="naitre">
+        <text>naitre</text>
+        <pos_sequence>VERB</pos_sequence>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="masse" deprel_group="obl:arg">
-        <text>à_la_masse</text>
-        <pos_sequence>ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: masse (NOUN), deprel: obl:arg, head-текст: être</explanation>
+      <reaction type="singleword" frequency="4" head_word="néant">
+        <text>néant</text>
+        <pos_sequence>NOUN</pos_sequence>
       </reaction>
-      <reaction type="singleword" frequency="0" head_word="état">
+      <reaction type="singleword" frequency="4" head_word="présent">
+        <text>présent</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="verbe">
+        <text>verbe</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="4" head_word="vie">
+        <text>vie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="3" head_word="avoir" deprel_group="aux:tense">
+        <text>avoir_été</text>
+        <pos_sequence>AUX AUX</pos_sequence>
+        <explanation>Головное слово: avoir (AUX), deprel: aux:tense, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="existence">
+        <text>existence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="faire">
+        <text>faire</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="individu">
+        <text>individu</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="là">
+        <text>là</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="personnalité">
+        <text>personnalité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="présence">
+        <text>présence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="3" head_word="état">
         <text>état</text>
         <pos_sequence>NOUN</pos_sequence>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>être_bien_dans_son_corps</text>
-        <pos_sequence>AUX ADV ADP DET NOUN</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: être</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>être_dieu</text>
-        <pos_sequence>AUX AUX</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: dieu</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
-        <text>être_humain</text>
-        <pos_sequence>AUX AUX</pos_sequence>
-        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: humain</explanation>
-      </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
+      <reaction type="multiword" frequency="3" head_word="être" deprel_group="cop">
         <text>être_ou_ne_pas_être</text>
         <pos_sequence>AUX CCONJ ADV ADV AUX</pos_sequence>
         <explanation>Головное слово: être (AUX), deprel: cop, head-текст: être</explanation>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
+      <reaction type="singleword" frequency="2" head_word="Hamlet">
+        <text>Hamlet</text>
+        <pos_sequence>PROPN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="essence">
+        <text>essence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="homme">
+        <text>homme</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="hêtre">
+        <text>hêtre</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="ici">
+        <text>ici</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="mal">
+        <text>mal</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="penser">
+        <text>penser</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="sembler">
+        <text>sembler</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="sentir">
+        <text>sentir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="2" head_word="sera">
+        <text>sera</text>
+        <pos_sequence>AUX</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="2" head_word="être" deprel_group="cop">
+        <text>être_humain</text>
+        <pos_sequence>AUX AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: humain</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="Nous">
+        <text>Nous</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aimer">
+        <text>aimer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aimé">
+        <text>aimé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="aimée">
+        <text>aimée</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="amorphe">
+        <text>amorphe</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="amoureux">
+        <text>amoureux</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="attendre">
+        <text>attendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="lit" deprel_group="obl:arg">
+        <text>au_lit</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: lit (NOUN), deprel: obl:arg, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="autrui">
+        <text>autrui</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="bien" deprel_group="advmod">
+        <text>bien_dans_sa_peau</text>
+        <pos_sequence>ADV ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: bien (ADV), deprel: advmod, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="certain">
+        <text>certain</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="chose">
+        <text>chose</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="comprendre">
+        <text>comprendre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="confiance">
+        <text>confiance</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="contente">
+        <text>contente</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>de_bonne_humeur</text>
+        <pos_sequence>AUX ADP ADJ</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: humeur</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="disparaitre">
+        <text>disparaitre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>en_vie</text>
+        <pos_sequence>AUX ADP</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: vie</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="entier">
+        <text>entier</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="entité">
+        <text>entité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="envie">
+        <text>envie</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="conj">
+        <text>et_avoir</text>
+        <pos_sequence>CCONJ VERB</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="finalité">
+        <text>finalité</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="fou">
+        <text>fou</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="grand">
+        <text>grand</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="ici" deprel_group="advmod">
+        <text>ici_maintenant</text>
+        <pos_sequence>ADV ADV</pos_sequence>
+        <explanation>Головное слово: ici (ADV), deprel: advmod, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="reparandum">
+        <text>je_pense_donc_je_suis</text>
+        <pos_sequence>AUX PRON ADV PRON AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: reparandum, head-текст: pense</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="je" deprel_group="nsubj">
+        <text>je_suis</text>
+        <pos_sequence>PRON AUX</pos_sequence>
+        <explanation>Головное слово: je (PRON), deprel: nsubj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>l'expression_de_son_propre_moi</text>
+        <pos_sequence>AUX DET ADP DET ADJ PRON</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: expression</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="libre">
+        <text>libre</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="mal" deprel_group="advmod">
+        <text>mal_dans_sa_peau</text>
+        <pos_sequence>ADV ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: mal (ADV), deprel: advmod, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mer">
+        <text>mer</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>mieux_que_paraitre</text>
+        <pos_sequence>AUX SCONJ VERB</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: mieux</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="mort">
+        <text>mort</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="non-existence">
+        <text>non-existence</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="occupé">
+        <text>occupé</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="avoir" deprel_group="conj">
+        <text>ou_avoir</text>
+        <pos_sequence>CCONJ VERB</pos_sequence>
+        <explanation>Головное слово: avoir (VERB), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="conj">
+        <text>ou_ne_pas</text>
+        <pos_sequence>CCONJ ADV ADV</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="zêtre" deprel_group="conj">
+        <text>ou_ne_pas_zêtre</text>
+        <pos_sequence>CCONJ ADV ADV NOUN</pos_sequence>
+        <explanation>Головное слово: zêtre (NOUN), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="dislocated">
+        <text>ou_ne_pas_être,_là_est_la_question</text>
+        <pos_sequence>AUX CCONJ ADV ADV AUX PUNCT ADV AUX DET</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: dislocated, head-текст: question</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="conj">
+        <text>ou_ne_pas_être,_telle....</text>
+        <pos_sequence>CCONJ ADV ADV AUX PUNCT ADJ PUNCT</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>ou_ne_pas_être_telle_est_la_question</text>
+        <pos_sequence>AUX CCONJ ADV ADV AUX ADJ AUX DET</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: question</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="conj">
+        <text>ou_pas</text>
+        <pos_sequence>CCONJ ADV</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: conj, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="parfait">
+        <text>parfait</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="pas" deprel_group="advmod">
+        <text>pas_être</text>
+        <pos_sequence>ADV AUX</pos_sequence>
+        <explanation>Головное слово: pas (ADV), deprel: advmod, head-текст: être</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="passer">
+        <text>passer</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="peau">
+        <text>peau</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="peut-être">
+        <text>peut-être</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plante">
+        <text>plante</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="plénitude">
+        <text>plénitude</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="prudent">
+        <text>prudent</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="quelqu'un">
+        <text>quelqu'un</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="recevoir">
+        <text>recevoir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="relax">
+        <text>relax</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="ressentir">
+        <text>ressentir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="revivre">
+        <text>revivre</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="s'étirer">
+        <text>s'étirer</text>
+        <pos_sequence>PRON</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sage">
+        <text>sage</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>se_battre</text>
+        <pos_sequence>AUX PRON</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: battre</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>se_montrer</text>
+        <pos_sequence>AUX PRON</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: montrer</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="aux:tense">
+        <text>se_sentir_présent</text>
+        <pos_sequence>AUX PRON ADJ</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: aux:tense, head-текст: sentir</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>soi_et_l'autre</text>
+        <pos_sequence>AUX CCONJ DET PRON</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: soi</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sois">
+        <text>sois</text>
+        <pos_sequence>INTJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="spirituel">
+        <text>spirituel</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="sympa">
+        <text>sympa</text>
+        <pos_sequence>ADJ</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>telle_est_la_question</text>
+        <pos_sequence>AUX AUX DET NOUN</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: telle</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="temps">
+        <text>temps</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>to_be</text>
+        <pos_sequence>AUX X</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: to</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="tout">
+        <text>tout</text>
+        <pos_sequence>ADV</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>une_personne</text>
+        <pos_sequence>AUX DET</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: personne</explanation>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="venir">
+        <text>venir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="voir">
+        <text>voir</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vue">
+        <text>vue</text>
+        <pos_sequence>NOUN</pos_sequence>
+      </reaction>
+      <reaction type="singleword" frequency="1" head_word="vécu">
+        <text>vécu</text>
+        <pos_sequence>VERB</pos_sequence>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="écoute" deprel_group="obl:arg">
+        <text>à_l'écoute</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: écoute (NOUN), deprel: obl:arg, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="masse" deprel_group="obl:arg">
+        <text>à_la_masse</text>
+        <pos_sequence>ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: masse (NOUN), deprel: obl:arg, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>être_bien_dans_son_corps</text>
+        <pos_sequence>AUX ADV ADP DET NOUN</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: être</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
+        <text>être_dieu</text>
+        <pos_sequence>AUX AUX</pos_sequence>
+        <explanation>Головное слово: être (AUX), deprel: cop, head-текст: dieu</explanation>
+      </reaction>
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
         <text>être_ou_ne_pas_être,_telle_est_la_question</text>
         <pos_sequence>AUX AUX CCONJ ADV ADV AUX PUNCT AUX DET NOUN</pos_sequence>
         <explanation>Головное слово: être (AUX), deprel: cop, head-текст: telle</explanation>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="être" deprel_group="cop">
+      <reaction type="multiword" frequency="1" head_word="être" deprel_group="cop">
         <text>être_ou_ne_pas_être_telle_est_la_question</text>
         <pos_sequence>AUX AUX CCONJ ADV ADV AUX ADJ AUX DET</pos_sequence>
         <explanation>Головное слово: être (AUX), deprel: cop, head-текст: question</explanation>
       </reaction>
-      <reaction type="multiword" frequency="0" head_word="soi-même" deprel_group="xcomp">
+      <reaction type="multiword" frequency="1" head_word="soi-même" deprel_group="xcomp">
         <text>être_soi-même</text>
         <pos_sequence>AUX PRON</pos_sequence>
         <explanation>Головное слово: soi-même (PRON), deprel: xcomp, head-текст: être</explanation>
