@@ -107,10 +107,10 @@
     <span class="country-label">
         Страна:
         <select class="country-select" id="countrySelect">
-            <option value="france"      {% if country == 'france'      %}selected{% endif %}>Франция</option>
-            <option value="belgium"     {% if country == 'belgium'     %}selected{% endif %}>Бельгия</option>
-            <option value="canada"      {% if country == 'canada'      %}selected{% endif %}>Канада</option>
-            <option value="switzerland" {% if country == 'switzerland' %}selected{% endif %}>Швейцария</option>
+            <option value="France"      {% if country == 'France'      %}selected{% endif %}>Франция</option>
+            <option value="Belgique"     {% if country == 'Belgique'     %}selected{% endif %}>Бельгия</option>
+            <option value="Canada"      {% if country == 'Canada'      %}selected{% endif %}>Канада</option>
+            <option value="Suisse" {% if country == 'Suisse' %}selected{% endif %}>Швейцария</option>
         </select>
     </span>
     <a href="{{ url_for('catalog_page') }}" class="back-link">&larr; В каталог</a>
